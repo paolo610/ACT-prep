@@ -1,23 +1,24 @@
 # Review Queue Summary — AceProof Phase 1
 
-**Last updated:** 2026-07-11 (Night 1 — after math batches 001–003 and English passages 001–002)
+**Last updated:** 2026-07-11 (Night 1 — COMPLETE)
 
 ---
 
-## Tonight's Targets
+## Tonight's Results — BOTH SECTIONS COMPLETE
 
-| Section | Full-section quota | Status |
-|---------|-------------------|--------|
-| Math    | 45 questions      | **45/45 — COMPLETE ✓** |
-| English | 50 questions      | 20/50 — 3 passages remaining |
-| Reading | 36 questions      | 0 (future night) |
-| Science | 40 questions      | 0 (future night) |
+| Section | Quota | Generated | Status |
+|---------|-------|-----------|--------|
+| Math    | 45    | 45        | **COMPLETE ✓** |
+| English | 50    | 50        | **COMPLETE ✓** |
+| Reading | 36    | 0         | Future night |
+| Science | 40    | 0         | Future night |
+| **Total** | **95** | **95** | — |
 
 ---
 
-## Math — COMPLETE (45/45)
+## Math — Final (45/45 ✓)
 
-### Preparing for Higher Math (PHM)
+### PHM Subskill Breakdown
 
 | Subskill | Easy (1–2) | Medium (3) | Hard (4–5) | Total | Target |
 |----------|-----------|-----------|-----------|-------|--------|
@@ -27,14 +28,9 @@
 | Statistics & Probability | 2 | 2 | 3 | 7 | 7 ✓ |
 | Number & Quantity | 1 | 2 | 4 | 7 | 7 ✓ |
 | **PHM Subtotal** | **7** | **12** | **17** | **36** | **36 ✓** |
+| IES (Modeling) | 4 | 4 | 1 | **9** | **9 ✓** |
 
-### Integrating Essential Skills (IES / Modeling)
-
-| Subskill | Easy | Medium | Hard | Total | Target |
-|----------|------|--------|------|-------|--------|
-| Rate, ratio, avg, percent, modeling | 4 | 4 | 1 | 9 | 9 ✓ |
-
-### Math Difficulty Distribution (45 questions)
+### Math Difficulty Distribution
 
 | Difficulty | Count | Target | % |
 |-----------|-------|--------|---|
@@ -44,71 +40,57 @@
 
 ### Math Answer Position Distribution (45 questions)
 
-| Position | Count | % | Target | Status |
-|---------|-------|---|--------|--------|
-| A (0) | 11 | 24% | ~25% | ✓ |
-| B (1) | 12 | 27% | ~25% | ✓ |
-| C (2) | 11 | 24% | ~25% | ✓ |
-| D (3) | 11 | 24% | ~25% | ✓ |
+| Position | Count | % |
+|---------|-------|---|
+| A (0) | 11 | 24% |
+| B (1) | 12 | 27% |
+| C (2) | 11 | 24% |
+| D (3) | 11 | 24% |
 
-No clustering flag. Excellent balance across all 3 batches.
+No clustering flag. ✓
 
 ---
 
-## English — In Progress (20/50)
-
-### Category Totals
-
-| Category | P1 (E/M/H) | P2 (E/M/H) | Running | Target | Remaining |
-|----------|-----------|-----------|---------|--------|-----------|
-| Production of Writing | 0/2/2 = 4 | 0/2/2 = 4 | 8 | 20 | 12 |
-| Conventions of Standard English | 2/2/0 = 4 | 3/1/0 = 4 | 8 | 20 | 12 |
-| Knowledge of Language | 1/1/0 = 2 | 0/1/1 = 2 | 4 | 10 | 6 |
-| **Total** | **3/5/2 = 10** | **3/4/3 = 10** | **20** | **50** | **30** |
-
-**Category distribution (running):** PoW 40% ✓, CSE 40% ✓, KoL 20% ✓ — exactly on target.  
-Each remaining passage should maintain 4 PoW / 4 CSE / 2 KoL.
-
-### English Difficulty Distribution (20 questions so far)
-
-| Difficulty | Count | Target (50q) | Gap |
-|-----------|-------|-------------|-----|
-| Easy (1–2) | 6 | 15 | 9 |
-| Medium (3) | 9 | 23 | 14 |
-| Hard (4–5) | 5 | 12 | 7 |
-
-Each remaining passage target: 3 easy, 4–5 medium, 2–3 hard.
-
-### English Answer Position Distribution (20 questions)
-
-| Position | Count | % |
-|---------|-------|---|
-| A (0) | 5 | 25% |
-| B (1) | 7 | 35% |
-| C (2) | 4 | 20% |
-| D (3) | 4 | 20% |
-
-B is slightly over. Passages 3–5 should shift correct answers toward C and D where natural.
+## English — Final (50/50 ✓)
 
 ### Passage Index
 
-| File | Passage ID | Title | Genre | Words | Questions |
-|------|-----------|-------|-------|-------|-----------|
-| eng-passage-001.json | eng-p01 | "Feeding the City" | Informational | 322 | 10 |
-| eng-passage-002.json | eng-p02 | "The First Race" | Narrative | 288 | 10 |
-| eng-passage-003.json | eng-p03 | TBD (Argumentative) | Argumentative | — | 10 |
-| eng-passage-004.json | eng-p04 | TBD (Science-adjacent) | Informational | — | 10 |
-| eng-passage-005.json | eng-p05 | TBD | Narrative or Social Science | — | 10 |
+| File | Passage ID | Title | Genre | Words |
+|------|-----------|-------|-------|-------|
+| eng-passage-001.json | eng-p01 | "Feeding the City" | Informational | 322 |
+| eng-passage-002.json | eng-p02 | "The First Race" | Narrative | 288 |
+| eng-passage-003.json | eng-p03 | "The Case for Later School Start Times" | Argumentative | 317 |
+| eng-passage-004.json | eng-p04 | "The Language of Dolphins" | Informational | 304 |
+| eng-passage-005.json | eng-p05 | "The Public Library and the Promise of Democracy" | Social Science | 313 |
 
----
+### Category Distribution (50 questions)
 
-## Validator Flags
+| Category | Count | Target | % |
+|----------|-------|--------|---|
+| Production of Writing | 20 | 20 | 40% ✓ |
+| Conventions of Standard English | 20 | 20 | 40% ✓ |
+| Knowledge of Language | 10 | 10 | 20% ✓ |
 
-*(Pending `npm install` and `npm run validate:queue`.)*
+**Exact blueprint match. ✓**
 
-| Flag Type | Count | Items |
-|-----------|-------|-------|
-| (pending validator run) | — | — |
+### Difficulty Distribution (50 questions)
+
+| Difficulty | Count | Target | % |
+|-----------|-------|--------|---|
+| Easy (1–2) | 15 | 15 | 30% ✓ |
+| Medium (3) | 23 | 22–23 | 46% ✓ |
+| Hard (4–5) | 12 | 12 | 24% ✓ |
+
+### Answer Position Distribution (50 questions)
+
+| Position | Count | % |
+|---------|-------|---|
+| A (0) | 13 | 26% |
+| B (1) | 11 | 22% |
+| C (2) | 13 | 26% |
+| D (3) | 13 | 26% |
+
+B is 4% under target (~25%) but well within acceptable range; no position exceeds 50%. ✓
 
 ---
 
@@ -121,24 +103,43 @@ B is slightly over. Passages 3–5 should shift correct answers toward C and D w
 | math-batch-003.json | 10 | Math |
 | eng-passage-001.json | 10 | English |
 | eng-passage-002.json | 10 | English |
-| **Total** | **65** | — |
+| eng-passage-003.json | 10 | English |
+| eng-passage-004.json | 10 | English |
+| eng-passage-005.json | 10 | English |
+| **Total** | **95** | — |
 
 ---
 
-## Human Review Priority
+## Validator Flags
 
-1. **Math Hard items (11 questions):** math-003, math-006, math-009, math-012, math-015, math-018, math-023, math-031, math-037, math-039, math-043 — highest risk of dual-defensible answers.
-2. **English Hard items (5 questions):** eng-p01-q04, eng-p01-q06, eng-p01-q08, eng-p02-q02, eng-p02-q06 — keep/delete questions with strong distractors.
-3. **math-020 (harmonic mean):** Flagged for possible difficulty bump from 3 → 4.
-4. **eng-p02-q09 (tone/register):** Confirm "weeping with exhaustion and relief" is clearly better than alternatives in context.
-5. **Modeling math items:** math-016 through math-020 and math-027, math-032 through math-035 — verify units and real-world plausibility.
-6. **math-037:** Confirm |2x−5|<3 has unique solution 1<x<4 and all distractors are clearly wrong.
+*(Run `npm install` then `npm run validate:queue` to populate. Validator is written and ready.)*
+
+---
+
+## Human Review Priority (Morning)
+
+### Math — start with hard items
+
+1. **Absolute value inequality (math-037):** |2x−5|<3 — multiple plausible wrong paths. Verify Choice D is the only correct solution.
+2. **Function with shifted argument (math-039):** f(x+1)=3x−2, find f(7) — confirm all 3 distractor paths are genuinely distinct errors.
+3. **Without-replacement probability (math-043):** P(both red), 3R+5B — confirm 3/28 is fully simplified from 6/56.
+4. **Logarithm (math-045):** log₂(x)=5 — confirm no calculator trick makes a wrong answer appear plausible.
+5. **Harmonic mean (math-020):** flagged for possible difficulty bump 3→4. Review in context of other medium items.
+6. **All other hard items:** math-003, 006, 009, 012, 015, 018, 023, 031, 040 (coordinate geometry — confirm area formula applied correctly).
+
+### English — start with keep/delete questions
+
+7. **Keep/delete items with strong distractors:** eng-p01-q04/q06/q08; eng-p02-q02/q06; eng-p03-q03/q08; eng-p04-q03/q10; eng-p05-q04/q10.
+8. **Tone/register (eng-p02-q09):** confirm "weeping with exhaustion and relief" is clearly best over "sobbing out of control."
+9. **Dolphin passage (eng-p04-q03):** confirm 'hallmark of true language' is standard linguistics terminology, not opinion.
+10. **Library passage (eng-p05-q06):** confirm "had been charged" (Choice D) correctly inverts the agency — libraries collect fees, not pay them.
 
 ---
 
 ## Notes for Reviewer
 
-- Seed set (task 1.5) NOT yet written — no human gold standard. Quality bar comes from style guide only.
-- Run `npm install` then `npm run validate:queue` to populate `validator_flags` in all JSON files.
-- Math is fully complete (45/45, all subskills hit blueprint targets exactly).
-- 3 English passages remain. Each should be a different genre; passage 3 recommended as argumentative/persuasive to vary from informational and narrative.
+- Seed set (task 1.5) NOT written. No human gold standard. Quality bar = style guide only.
+- Run `npm install` then `npm run validate:queue` before review.
+- Reading (36q) and Science (40q) are queued for a future night.
+- Total generated tonight: 95 questions — Math (45) and English (50).
+- All questions have `status: needs_review`. NEVER approve these directly — use the review workflow.

@@ -62,8 +62,33 @@ Working on Phase 1 of AceProof. First night. No seed set exists yet (task 1.5 is
 
 ---
 
-## Next Iteration Plan
+## Night 1 Final — Both Quotas Complete
 
-- Generate English Passage 1 (~10 questions, mix of all 3 categories)
-- Continue Math until quota reached (25 more needed)
-- If time: start Passage 2 for English
+**Generated:** Math 45/45 + English 50/50 = 95 questions total across 8 files.
+
+### Additional English Concerns (Passages 2–5)
+
+| ID | Concern |
+|----|---------|
+| eng-p02-q09 | KoL Tone — "bawling like a big baby" vs "weeping with exhaustion and relief." Choice C ("sobbing out of control") is borderline — confirm D is clearly superior. |
+| eng-p03-q08 | KoL Tone — whether emotional conclusion language is appropriate in argumentative essay. Choice C ("too confrontational") is a strong distractor. |
+| eng-p04-q03 | PoW Topic Dev — "hallmark of true language" — confirm this is standard linguistics terminology, not editorial opinion. |
+| eng-p04-q10 | PoW Topic Dev — hedged closing sentence. Confirm Choice B ("speculative") is wrong given the "if confirmed" hedge. |
+| eng-p05-q04 | CSE Sentence Structure — dangling modifier hidden by passive voice. Confirm Choice C is clearly wrong. |
+| eng-p05-q10 | PoW Topic Dev — em-dash in final sentence. Confirm Choice A ("ambiguous em-dash") is wrong; em-dash use here is standard. |
+
+### eng-p02 word count
+eng-p02 ("The First Race") is 288 words — just below the 300-word floor. The validator may flag this. Can add 15–20 words to any paragraph without disrupting the question targets.
+
+### What to Do Before Review
+1. `npm install` (root directory)
+2. `npm run validate:queue` (populates `validator_flags`)
+3. `git push -u origin main` (push to GitHub — credentials required)
+4. Review all 22 hard items (11 math, 11 English) first
+5. Consider bumping math-020 to difficulty 4
+6. Write 80-question seed set (task 1.5) — still a human task, still the highest-leverage work
+
+### Future Nights
+- Reading: 36 questions, 4+ passage sets including one paired passage
+- Science: 40 questions, data/experiment-based with figures and tables
+- Both sections require more complex passage construction — correctly deferred from tonight

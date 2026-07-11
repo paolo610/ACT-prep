@@ -1,0 +1,326 @@
+{
+  "passage": {
+    "id": "eng-p04",
+    "section": "english",
+    "genre": "informational",
+    "text": "Dolphins are among the most vocal animals on Earth. Unlike most mammals, {1}which communicates primarily through sounds{1}, dolphins use an intricate combination of clicks, whistles, and body language to convey information to one another. Scientists who study this behavior have concluded that dolphin communication {2}copies the complexity of human language{2} in several key respects.\n\nPerhaps the most remarkable aspect of dolphin communication is the use of signature whistles. Each dolphin {6}develop{6} its own unique whistle that functions much like a name—a sound so distinctive that other members of the pod can recognize the individual producing it from a distance. Mothers and calves use these signature whistles to locate one another in large, active pods. {3}Some researchers even argue that dolphins may be capable of learning novel combinations of signals to convey new meanings—a hallmark of true language.{3}\n\nDolphins also use a sophisticated system of echolocation. By {9}producing and emitting high-frequency clicks{9}, they can detect objects as small as a golf ball from many meters away. This ability allows them to navigate in murky water and to hunt prey with {7}extraordinary, unmatched, and exceptional accuracy{7}.\n\n{4}Having studied dolphin behavior for decades, remarkable insights have been discovered by marine biologists.{4} These insights include evidence that dolphins form long-term social alliances and maintain relationships through sustained vocal exchange. When members of a pod are separated, they call out to one another with distinctive patterns of sound. Dolphins are, in fact, among the few non-human species for whom individual recognition through vocalization has been scientifically documented.\n\nScientists are now beginning to map the structure of dolphin communication{8}, and they hope{8} to identify consistent patterns that could inform our understanding of language evolution. If dolphins can produce and interpret complex signals in social contexts, they challenge long-standing assumptions that language is uniquely human. {10}This possibility, if confirmed, would reshape the field of comparative cognition entirely.{10}",
+    "word_count": 304,
+    "graphics": null,
+    "question_ids": [
+      "eng-p04-q01",
+      "eng-p04-q02",
+      "eng-p04-q03",
+      "eng-p04-q04",
+      "eng-p04-q05",
+      "eng-p04-q06",
+      "eng-p04-q07",
+      "eng-p04-q08",
+      "eng-p04-q09",
+      "eng-p04-q10"
+    ],
+    "source": "original",
+    "created_at": "2026-07-11T05:00:00Z"
+  },
+  "questions": [
+    {
+      "id": "eng-p04-q01",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Usage",
+      "difficulty": 1,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following is the best version of the underlined portion 'Unlike most mammals, {1}which communicates primarily through sounds{1}'?",
+      "choices": [
+        "which communicate primarily through sounds",
+        "who communicates primarily through sounds",
+        "who communicate primarily through sounds",
+        "NO CHANGE: which communicates primarily through sounds"
+      ],
+      "answer_index": 0,
+      "explanation": "The antecedent is 'most mammals' — a plural, non-human noun. The relative pronoun 'which' is correct for non-human nouns. The verb must agree with the plural antecedent, so 'communicate' (plural) is required, not 'communicates' (singular).",
+      "distractor_rationales": [
+        "Choice B ('who communicates'): Uses 'who,' which is reserved for human referents, not non-human animals in formal writing — and retains the singular 'communicates,' which does not agree with the plural 'most mammals.'",
+        "Choice C ('who communicate'): Fixes the agreement ('communicate' is plural and correct) but uses the wrong pronoun: 'who' is for humans; 'which' is the standard pronoun for non-human animals.",
+        "Choice D (NO CHANGE — 'which communicates'): The pronoun 'which' is correct for non-human mammals, but 'communicates' is singular and does not agree with the plural antecedent 'most mammals.'"
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q02",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Word Choice",
+      "difficulty": 3,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following best replaces the underlined word in '{2}copies the complexity of human language{2}'?",
+      "choices": [
+        "rivals",
+        "imitates",
+        "duplicates",
+        "NO CHANGE: copies"
+      ],
+      "answer_index": 0,
+      "explanation": "'Rivals' means matches or competes with in quality — precisely the right word when claiming dolphin communication is comparably sophisticated to human language. 'Copies' and 'imitates' both imply dolphins are mimicking or repeating human language, which is factually incorrect (they have an independent system). 'Duplicates' overstates by implying exact replication.",
+      "distractor_rationales": [
+        "Choice B ('imitates'): Implies that dolphin communication is a replica or imitation of human language — factually misleading, since dolphin communication is an independent system, not a copy of ours.",
+        "Choice C ('duplicates'): Implies exact, one-to-one replication; dolphins do not duplicate human language, and the essay explicitly qualifies this by saying 'in several key respects.'",
+        "Choice D (NO CHANGE — 'copies'): Has the same problem as 'imitates': it suggests dolphins are reproducing human language, conflating imitation with independent parallel complexity."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q03",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 4,
+      "passage_id": "eng-p04",
+      "stem": "The writer is considering keeping or deleting the sentence '{3}Some researchers even argue that dolphins may be capable of learning novel combinations of signals to convey new meanings—a hallmark of true language.{3}' from the second paragraph. Should this sentence be kept?",
+      "choices": [
+        "NO — it introduces a speculative claim that goes beyond the factual information in the paragraph.",
+        "NO — 'a hallmark of true language' is a biased phrase that does not belong in an objective informational essay.",
+        "YES — it demonstrates that dolphins literally speak a form of human language, which is the essay's central argument.",
+        "YES — it builds on the signature whistle evidence to suggest a broader implication: that dolphin communication may involve genuine linguistic creativity, not just fixed signals."
+      ],
+      "answer_index": 3,
+      "explanation": "The sentence advances the paragraph's discussion of signature whistles by proposing that dolphins may not just repeat learned sounds but combine them in new ways — a key property of language. This is appropriately hedged ('Some researchers even argue...may be capable'), which is suitable for an informational essay presenting evolving scientific understanding. Choice A incorrectly frames 'speculative' as a disqualifying flaw in science writing.",
+      "distractor_rationales": [
+        "Choice A: Scientific informational writing regularly presents hypotheses alongside evidence; the hedge 'may be capable' appropriately signals that this is a researcher's argument, not established fact — it is not disqualifying speculation.",
+        "Choice B: 'A hallmark of true language' is a phrase used in linguistics to describe a recognized property of language systems; it is not opinion or bias but a technical reference to a scientific concept.",
+        "Choice C: The sentence does not claim dolphins speak human language — it argues they may combine signals in novel ways, which is a structural property of language, not the same as speaking a human tongue. This overstates the sentence's claim."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tests distinction between appropriate scientific hedging and speculation. Human reviewer: confirm 'hallmark of true language' is standard linguistics terminology and not opinion.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q04",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Sentence Structure",
+      "difficulty": 3,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following is the best version of the underlined sentence '{4}Having studied dolphin behavior for decades, remarkable insights have been discovered by marine biologists.{4}'?",
+      "choices": [
+        "NO CHANGE: Having studied dolphin behavior for decades, remarkable insights have been discovered by marine biologists.",
+        "Remarkable insights, having been studied by marine biologists for decades, have been discovered.",
+        "Having studied dolphin behavior for decades, marine biologists have discovered remarkable insights.",
+        "Remarkable insights have been discovered for decades as marine biologists studied dolphin behavior."
+      ],
+      "answer_index": 2,
+      "explanation": "The participial phrase 'Having studied dolphin behavior for decades' must modify the grammatical subject of the main clause. The original sentence's subject is 'remarkable insights,' but insights cannot study behavior — this is a dangling modifier. Choice C fixes it: the subject becomes 'marine biologists,' who can logically do the studying.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'Remarkable insights' cannot 'study dolphin behavior' — the introductory participial phrase dangles with no logical subject to modify.",
+        "Choice B ('Remarkable insights, having been studied...'): Rewrites the participial phrase in the passive ('having been studied') and relocates it mid-sentence, but the meaning is now distorted — marine biologists don't 'study insights'; they study dolphins. Still awkward and unclear.",
+        "Choice D ('Remarkable insights have been discovered for decades'): Uses the passive voice and eliminates the participial phrase, resolving the dangling modifier but producing a verbose, awkward sentence where 'for decades' modifies 'discovered' rather than the studying."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q05",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Organization, Unity & Cohesion",
+      "difficulty": 3,
+      "passage_id": "eng-p04",
+      "stem": "The writer wants to add the following sentence to the passage: 'Not all species of dolphin produce the same variety of sounds; some rely more heavily on whistles while others primarily use clicks.' Where in the passage would this sentence most logically fit?",
+      "choices": [
+        "In the first paragraph, after '...to convey information to one another'",
+        "After the first sentence of the third paragraph, after '...system of echolocation'",
+        "At the beginning of the fourth paragraph, before 'Having studied dolphin behavior'",
+        "At the end of the essay, after '...comparative cognition entirely'"
+      ],
+      "answer_index": 1,
+      "explanation": "The second paragraph focuses on whistles; the third paragraph introduces clicks (echolocation). A sentence noting that different dolphin species favor whistles vs. clicks bridges these two sections naturally. Placing it after the opening of the third paragraph ('Dolphins also use a sophisticated system of echolocation') introduces this variation before the detail about how echolocation clicks function.",
+      "distractor_rationales": [
+        "Choice A (after paragraph 1's second sentence): Too early — the essay has just introduced the general topic of dolphin communication; the distinction between whistle-reliant and click-reliant species is too specific for a general introductory paragraph.",
+        "Choice C (beginning of paragraph 4): Paragraph 4 discusses social alliances and long-term bonds — a topic unrelated to the whistle/click distinction; the sentence would interrupt the paragraph's focus.",
+        "Choice D (end of the essay): The concluding paragraph discusses the implications for understanding language evolution; inserting a species-comparison sentence about sound types disrupts the argument's climax."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q06",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Usage",
+      "difficulty": 2,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following is the best version of the underlined portion 'Each dolphin {6}develop{6} its own unique whistle'?",
+      "choices": [
+        "Each dolphin develops its own unique whistle",
+        "Each dolphins develops its own unique whistle",
+        "Each dolphin develop its own unique whistle",
+        "All dolphins develop its own unique whistle"
+      ],
+      "answer_index": 0,
+      "explanation": "'Each' takes a singular noun ('each dolphin') and a singular verb ('develops'). The original 'develop' is plural — it does not agree with the singular subject 'Each dolphin.' Choice A corrects the agreement.",
+      "distractor_rationales": [
+        "Choice B ('Each dolphins develops'): 'Each' requires a singular noun — 'dolphins' (plural) cannot follow 'each.' The verb 'develops' is correct in form, but the noun is wrong.",
+        "Choice C (NO CHANGE — 'Each dolphin develop'): 'Each dolphin' is singular; 'develop' is the plural form. The subject and verb do not agree.",
+        "Choice D ('All dolphins develop its own unique whistle'): Changes the subject to 'All dolphins' (plural) and correctly uses 'develop' (plural), but the pronoun 'its' (singular) no longer agrees with the plural subject 'All dolphins.' A new agreement error replaces the original one."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q07",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Effective Language Use",
+      "difficulty": 3,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following is the best version of the underlined phrase 'hunt prey with {7}extraordinary, unmatched, and exceptional accuracy{7}'?",
+      "choices": [
+        "NO CHANGE: extraordinary, unmatched, and exceptional accuracy",
+        "accuracy that is extraordinary, unmatched, and highly exceptional",
+        "accuracy beyond extraordinary or exceptional measure",
+        "exceptional accuracy"
+      ],
+      "answer_index": 3,
+      "explanation": "'Extraordinary,' 'unmatched,' and 'exceptional' are near-synonyms piled together without adding distinct meaning. One precise adjective — 'exceptional' — communicates the idea more cleanly and avoids redundancy.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): Stacking three synonymous adjectives ('extraordinary,' 'unmatched,' 'exceptional') creates emphasis through repetition rather than through precision — the rhetorical result is wordiness, not impact.",
+        "Choice B ('accuracy that is extraordinary, unmatched, and highly exceptional'): Restructures the phrase as a relative clause but keeps all three synonyms and adds 'highly,' compounding the redundancy rather than eliminating it.",
+        "Choice C ('accuracy beyond extraordinary or exceptional measure'): Reduces the list to two synonyms but adds the awkward phrase 'beyond...measure,' which is an idiom ('beyond measure') that has been distorted and does not read naturally here."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q08",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 2,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following is the best version of the underlined portion 'map the structure of dolphin communication{8}, and they hope{8} to identify'?",
+      "choices": [
+        "map the structure of dolphin communication and they hope to identify",
+        "map the structure of dolphin communication and, they hope, to identify",
+        "map the structure of dolphin communication, and they hope to identify",
+        "map the structure of dolphin communication; and they hope to identify"
+      ],
+      "answer_index": 2,
+      "explanation": "'Scientists are now beginning to map...' and 'they hope to identify...' are two independent clauses joined by 'and.' A comma must precede a coordinating conjunction when it joins two independent clauses in a compound sentence.",
+      "distractor_rationales": [
+        "Choice A (no punctuation): Omits the comma required before 'and' when joining two independent clauses — 'Scientists are beginning to map' and 'they hope to identify' are each complete sentences.",
+        "Choice B ('and, they hope, to identify'): Treats 'they hope' as a parenthetical inserted into a single clause rather than the start of an independent clause — the comma placement creates an awkward structure that doesn't reflect the sentence's actual grammar.",
+        "Choice D (semicolon + 'and'): A semicolon already serves as a full stop between independent clauses; adding the coordinating conjunction 'and' after a semicolon is nonstandard and redundant."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q09",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Clarity & Concision",
+      "difficulty": 3,
+      "passage_id": "eng-p04",
+      "stem": "Which of the following is the best version of the underlined phrase 'By {9}producing and emitting high-frequency clicks{9}'?",
+      "choices": [
+        "By producing, creating, and emitting high-frequency clicks",
+        "By emitting high-frequency clicks",
+        "NO CHANGE: By producing and emitting high-frequency clicks",
+        "By producing and then broadcasting high-frequency clicks"
+      ],
+      "answer_index": 1,
+      "explanation": "'Producing' and 'emitting' describe the same action — to produce a sound is to emit it. Listing them as separate steps is redundant. Choice B eliminates the redundancy while preserving the essential information about how echolocation works.",
+      "distractor_rationales": [
+        "Choice A ('producing, creating, and emitting'): Adds 'creating' to the list, compounding the redundancy — three synonymous verbs now describe a single action.",
+        "Choice C (NO CHANGE — 'producing and emitting'): The two verbs are near-synonymous in this context; to 'produce' a click is indistinguishable from 'emitting' it — the pairing adds words without adding meaning.",
+        "Choice D ('producing and then broadcasting'): Substitutes 'broadcasting' for 'emitting,' but the sequence 'producing and then broadcasting' still treats one action as two steps; 'broadcasting' also introduces a metaphor (radio/mass-media) that is imprecise in a scientific context."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    },
+    {
+      "id": "eng-p04-q10",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 4,
+      "passage_id": "eng-p04",
+      "stem": "The writer is considering keeping or deleting the final sentence of the essay: '{10}This possibility, if confirmed, would reshape the field of comparative cognition entirely.{10}' Should this sentence be kept?",
+      "choices": [
+        "NO — 'comparative cognition' is too technical a term for the general audience this essay addresses.",
+        "NO — the sentence makes a speculative prediction unsupported by the evidence in the essay.",
+        "YES — but only if it is placed before the previous sentence, which contains the logical setup.",
+        "YES — it converts the essay's specific evidence into a broader implication, giving the conclusion forward momentum by projecting the significance of the findings."
+      ],
+      "answer_index": 3,
+      "explanation": "A strong informational essay conclusion often gestures toward larger implications rather than merely restating facts. This sentence does exactly that: if the evidence about dolphin communication is confirmed, the impact on comparative cognition — the scientific field studying animal intelligence — would be substantial. The hedge 'if confirmed' maintains scientific accuracy. Choice B incorrectly equates projection with unsupported speculation.",
+      "distractor_rationales": [
+        "Choice A: The essay has already used technical terms like 'echolocation,' 'circadian rhythms,' and 'vocalization' without defining them; 'comparative cognition' is in the same register as the rest of the essay and does not stand out as excessively technical.",
+        "Choice B: The sentence is explicitly hedged ('if confirmed'), which is the standard way science writing signals that a conclusion is conditional — not that it is unsupported. The distinction between 'speculative' and 'conditional implication' is important here.",
+        "Choice C: The previous sentence ('they challenge long-standing assumptions that language is uniquely human') provides the context, and this sentence projects the consequence — reversing their order would place the consequence before the context, weakening the logical flow."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tests whether students recognize 'if confirmed' as a valid scientific hedge rather than disqualifying speculation.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T05:00:00Z"
+    }
+  ]
+}

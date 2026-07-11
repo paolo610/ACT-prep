@@ -1,0 +1,326 @@
+{
+  "passage": {
+    "id": "eng-p03",
+    "section": "english",
+    "genre": "argumentative",
+    "text": "Many American teenagers begin school as early as 7:00 in the morning, hours before their bodies are ready to learn. Research consistently shows that adolescents require eight to ten hours of sleep per night, yet most high school students get far less. {2}It is obvious that school districts should make the shift to later start times.{2}\n\nThe American Academy of Pediatrics {1}has, definitively, recommended{1} that middle and high schools begin no earlier than 8:30 a.m. Teenagers' circadian rhythms naturally shift during puberty, causing them to feel alert later at night and sleepy later in the morning. Studies show that most teenagers cannot simply adjust their sleep schedules through willpower—their biology prevents it. {5}Forcing adolescents to rise before dawn is therefore not just inconvenient; it is biologically counterproductive.{5}\n\nSchool districts that have adopted later start times report significant benefits. {9}One study found, that students who slept an average of just one additional hour{9} posted higher standardized test scores, showed lower rates of depression, and had {4}fewer absences{4}. {10}The economic benefits are also notable: fewer car accidents among sleep-deprived teen drivers save communities millions of dollars annually.{10}\n\nCritics argue that later start times create scheduling conflicts for {6}student-athletes who participate in after-school sports activities{6} and parents who rely on older siblings to supervise younger children. {7}These concerns are real but they are manageable{7}. Dozens of districts have navigated these logistics successfully. A minor adjustment to practice schedules is a reasonable trade-off for measurable improvements in student health.\n\nSleep deprivation is not a badge of honor. It is a public health crisis that happens to take place in schools. The solution is not to push students to try harder or sleep faster—{8}it is to stop demanding that teenagers behave like adults and start treating them like the developing human beings they are{8}.",
+    "word_count": 317,
+    "graphics": null,
+    "question_ids": [
+      "eng-p03-q01",
+      "eng-p03-q02",
+      "eng-p03-q03",
+      "eng-p03-q04",
+      "eng-p03-q05",
+      "eng-p03-q06",
+      "eng-p03-q07",
+      "eng-p03-q08",
+      "eng-p03-q09",
+      "eng-p03-q10"
+    ],
+    "source": "original",
+    "created_at": "2026-07-11T04:00:00Z"
+  },
+  "questions": [
+    {
+      "id": "eng-p03-q01",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 1,
+      "passage_id": "eng-p03",
+      "stem": "Which of the following is the best version of the underlined portion '{1}has, definitively, recommended{1}'?",
+      "choices": [
+        "has, definitely, recommended",
+        "has definitely recommended",
+        "has definitively recommended",
+        "has; definitively, recommended"
+      ],
+      "answer_index": 2,
+      "explanation": "'Definitively' (meaning conclusively or authoritatively) is the correct word; no commas are needed because 'definitively' is an ordinary adverb modifying 'recommended,' not a parenthetical interruption. The correct form is 'has definitively recommended.'",
+      "distractor_rationales": [
+        "Choice A ('has, definitely, recommended'): Makes two errors simultaneously — substitutes the imprecise adverb 'definitely' (meaning certainly) for the precise 'definitively' (meaning conclusively), and adds unnecessary commas around a non-parenthetical adverb.",
+        "Choice B ('has definitely recommended'): Uses 'definitely' (certainly) instead of 'definitively' (conclusively/authoritatively), losing the specific meaning that the recommendation was official and binding — while correctly removing the erroneous commas.",
+        "Choice D ('has; definitively, recommended'): Inserts a semicolon mid-phrase, which is only valid between independent clauses; this semicolon creates a fragment ('The American Academy of Pediatrics has') and introduces a second error alongside the erroneous comma."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q02",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Style",
+      "difficulty": 3,
+      "passage_id": "eng-p03",
+      "stem": "Which of the following is the best version of the underlined sentence '{2}It is obvious that school districts should make the shift to later start times.{2}'?",
+      "choices": [
+        "NO CHANGE: It is obvious that school districts should make the shift to later start times.",
+        "School districts should make the shift to later start times.",
+        "It goes without saying that school districts should make the shift to later start times.",
+        "Obviously, school districts should make the shift to later start times."
+      ],
+      "answer_index": 1,
+      "explanation": "In persuasive writing, framing a claim as 'obvious' presupposes agreement without earning it and can read as dismissive of counterarguments. Choice B restates the thesis directly and confidently as an assertion — without a hedge — which is stronger and more appropriate for an argumentative essay.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE — 'It is obvious that'): The word 'obvious' assumes the reader already agrees; in an essay that goes on to provide evidence for this position, it weakens the argument by implying no evidence is needed.",
+        "Choice C ('It goes without saying that'): A more verbose version of the same dismissive hedge as Choice A — 'it goes without saying' undercuts the essay's credibility by suggesting the argument needs no support.",
+        "Choice D ('Obviously, school districts...'): Relocates the same weak qualifier to the opening of the sentence; the rhetorical problem (asserting agreement rather than earning it) persists in the same degree."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q03",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Organization, Unity & Cohesion",
+      "difficulty": 4,
+      "passage_id": "eng-p03",
+      "stem": "The writer wants to add the following sentence to the fourth paragraph: 'Critics also suggest that later start times would be difficult to implement in rural districts, where bus routes are long and fixed.' Where in the fourth paragraph would this sentence most logically be placed?",
+      "choices": [
+        "After the first sentence (after '...younger children')",
+        "After the second sentence (after '...they are manageable')",
+        "At the very beginning of the paragraph, before 'Critics argue'",
+        "At the very end of the paragraph, after '...measurable improvements in student health'"
+      ],
+      "answer_index": 0,
+      "explanation": "The proposed sentence introduces an additional criticism — implementation difficulty in rural districts. Placing it after the first sentence groups it with the other criticism (scheduling conflicts for athletes and parents), so that both objections are addressed together before the rebuttal ('These concerns are real, but they are manageable') covers all of them.",
+      "distractor_rationales": [
+        "Choice B (after 'they are manageable'): Inserting another critic's objection after the rebuttal reverses the essay's rhetorical structure — the rebuttal should come after all criticisms, not before them.",
+        "Choice C (at the very beginning): The new sentence opens with 'Critics also suggest,' which presupposes a prior objection has already been introduced; placing it first leaves 'also' without a referent.",
+        "Choice D (at the very end): Inserting a new criticism after 'A minor adjustment to practice schedules is a reasonable trade-off' leaves the rural-implementation concern unaddressed, weakening the paragraph's conclusion."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tests understanding of claim-then-refute paragraph structure.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q04",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Usage",
+      "difficulty": 2,
+      "passage_id": "eng-p03",
+      "stem": "Which of the following is the best version of the underlined portion 'had {4}fewer absences{4}'?",
+      "choices": [
+        "had the fewest absences",
+        "had less absences",
+        "had lesser absences",
+        "had fewer absences"
+      ],
+      "answer_index": 3,
+      "explanation": "'Absences' is a countable noun, so the correct quantifier is 'fewer' (used with countable nouns: fewer books, fewer days, fewer absences). 'Less' is reserved for uncountable/mass nouns (less time, less stress).",
+      "distractor_rationales": [
+        "Choice A ('had the fewest absences'): Uses the superlative 'fewest,' which implies a comparison among three or more groups — not appropriate here, where the sentence describes the outcome for students who slept more.",
+        "Choice B ('had less absences'): Applies 'less' to a countable noun; 'less' is correct for mass or uncountable nouns (less water, less homework), but 'absences' can be counted, requiring 'fewer.'",
+        "Choice C ('had lesser absences'): 'Lesser' is an adjective meaning 'of lower importance or rank' (the lesser of two evils), not a quantifier for counting — it cannot replace 'fewer' in this context."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q05",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 3,
+      "passage_id": "eng-p03",
+      "stem": "The writer is considering deleting the underlined sentence '{5}Forcing adolescents to rise before dawn is therefore not just inconvenient; it is biologically counterproductive.{5}' from the second paragraph. Should the writer keep or delete this sentence?",
+      "choices": [
+        "Keep it — it introduces new scientific evidence about adolescent health that supplements the information about circadian rhythms.",
+        "Delete it — the sentence makes a new claim that the paragraph does not support with evidence.",
+        "Keep it — it synthesizes the preceding explanation of circadian rhythms into an evaluative claim ('biologically counterproductive'), sharpening the argument by naming the consequence of early start times.",
+        "Delete it — the previous sentence about circadian rhythm shifts already establishes why early start times are harmful, making this sentence redundant."
+      ],
+      "answer_index": 2,
+      "explanation": "The sentence does not introduce new evidence (Choice A is wrong about its function); it draws a conclusion from the evidence just provided. 'Forcing adolescents to rise before dawn is...biologically counterproductive' translates the explanation of circadian shifts into a pointed evaluative claim, doing rhetorical work the prior sentence does not do alone. Choice D is wrong because naming a consequence ('counterproductive') is distinct from explaining the mechanism (circadian shifts).",
+      "distractor_rationales": [
+        "Choice A: The sentence contains no new scientific evidence — it is a conclusion drawn from the circadian rhythm information already presented. Keeping it is correct, but 'introduces new evidence' misidentifies its function.",
+        "Choice B: The claim is directly supported by the preceding sentences (circadian rhythm shifts cause adolescents to stay up late and feel sleepy in the morning); 'biologically counterproductive' is the logical conclusion of that explanation.",
+        "Choice D: The prior sentence explains the mechanism (circadian shifts alter sleep timing); this sentence judges the implication ('therefore not just inconvenient; it is biologically counterproductive'). They perform different functions and together are more effective than either alone."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q06",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Effective Language Use",
+      "difficulty": 3,
+      "passage_id": "eng-p03",
+      "stem": "Which of the following is the best version of the underlined phrase '{6}student-athletes who participate in after-school sports activities{6}'?",
+      "choices": [
+        "NO CHANGE: student-athletes who participate in after-school sports activities",
+        "student-athletes with after-school commitments",
+        "athletes and students who are involved in various sports and extracurricular activities that occur after school",
+        "student participants in after-school athletic activities"
+      ],
+      "answer_index": 1,
+      "explanation": "The phrase 'student-athletes who participate in after-school sports activities' is redundant: 'student-athletes' already implies sports participation. The revision 'student-athletes with after-school commitments' removes the redundancy while preserving the key information — that their schedules extend into the afternoon.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'Student-athletes' already identifies these students as people who play sports; adding 'who participate in after-school sports activities' restates the athletic identity without adding information.",
+        "Choice C ('athletes and students who are involved in various sports and extracurricular activities that occur after school'): Even more verbose than the original — 'athletes and students,' 'various,' and 'extracurricular activities' each add length without adding clarity.",
+        "Choice D ('student participants in after-school athletic activities'): Replaces one redundancy with another: 'student participants' is vague where 'student-athletes' was specific, and 'athletic activities' still partially repeats the idea embedded in 'student-athletes.'"
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q07",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 3,
+      "passage_id": "eng-p03",
+      "stem": "Which of the following is the best version of the underlined portion '{7}These concerns are real but they are manageable{7}'?",
+      "choices": [
+        "NO CHANGE: These concerns are real but they are manageable",
+        "These concerns are real but, they are manageable",
+        "These concerns are real but they're manageable",
+        "These concerns are real, but they are manageable"
+      ],
+      "answer_index": 3,
+      "explanation": "When a coordinating conjunction ('but') joins two independent clauses ('These concerns are real' and 'they are manageable'), a comma must precede the conjunction. Choice D places the comma correctly.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'These concerns are real' and 'they are manageable' are each independent clauses; omitting the comma before 'but' violates the standard rule for compound sentences.",
+        "Choice B ('but, they are manageable'): Moves the comma to after 'but' rather than before it — the comma should precede the coordinating conjunction, separating the two clauses, not follow it.",
+        "Choice C ('but they're manageable'): The contraction 'they're' is a neutral stylistic choice, but it does not fix the missing comma before 'but'; the punctuation error remains."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q08",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Tone",
+      "difficulty": 4,
+      "passage_id": "eng-p03",
+      "stem": "The writer is considering keeping or deleting the underlined clause '{8}it is to stop demanding that teenagers behave like adults and start treating them like the developing human beings they are{8}.' Should the writer keep this clause?",
+      "choices": [
+        "YES — the emotional directness is appropriate for a concluding sentence; the contrast between 'demanding' and 'treating' reinforces the essay's central argument about the gap between adult expectations and adolescent biology.",
+        "YES — the clause introduces the essay's first and only characterization of adult behavior, which broadens the scope of the argument.",
+        "NO — the clause is too confrontational in tone and may alienate readers who would otherwise be sympathetic to the essay's position.",
+        "NO — 'developing human beings' is too vague; the essay should end with specific, data-driven language consistent with the evidence presented earlier."
+      ],
+      "answer_index": 0,
+      "explanation": "An argumentative essay's conclusion may appropriately use emotional appeal, especially when grounded in the evidence already presented. The contrast between 'demanding' and 'treating' is intentional rhetoric that underscores the essay's core tension. Choice A correctly identifies both the strategy and its function. Choices C and D apply overly prescriptive rules ('no emotion,' 'only data') that ignore the rhetorical purpose of a concluding appeal.",
+      "distractor_rationales": [
+        "Choice B: The clause's contrast between 'demanding' and 'treating' does touch on adult expectations, but this is not the clause's primary function, nor is it 'the only' such reference — the essay implicitly characterizes adult decision-making throughout. The reasoning in Choice B is too narrow and partly inaccurate.",
+        "Choice C: Emotional directness is a legitimate and often effective rhetorical strategy for a conclusion in persuasive writing, especially after factual evidence has been presented. 'Too confrontational' is a judgment call not supported by rhetorical convention when the appeal is grounded in evidence.",
+        "Choice D: 'Developing human beings' is deliberately general — it evokes adolescents' biological reality without clinical jargon, appealing to readers' recognition of that reality. Requiring every sentence to be data-driven is not a standard rule for persuasive writing conclusions."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tone and rhetoric judgment. Human reviewer: confirm Choice A is clearly superior to C (which argues it's too confrontational).",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q09",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 2,
+      "passage_id": "eng-p03",
+      "stem": "Which of the following is the best version of the underlined portion '{9}One study found, that students who slept an average of just one additional hour{9}'?",
+      "choices": [
+        "NO CHANGE: One study found, that students who slept an average of just one additional hour",
+        "One study found that, students who slept an average of just one additional hour",
+        "One study found; that students who slept an average of just one additional hour",
+        "One study found that students who slept an average of just one additional hour"
+      ],
+      "answer_index": 3,
+      "explanation": "No comma or semicolon should separate a verb from its object clause. 'Found that' introduces an indirect statement; the connector 'that' attaches directly to 'found' without punctuation. The correct version is 'One study found that students...' with no internal punctuation.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE — 'found, that'): A comma after 'found' separates the verb from its object clause, creating an incorrect pause; 'that' begins the complement of the verb and should not be preceded by a comma.",
+        "Choice B ('found that, students'): Moves the erroneous comma to after 'that,' which now incorrectly separates the conjunction from the clause it introduces; the same punctuation error appears in a different position.",
+        "Choice C ('found; that students'): A semicolon can only separate independent clauses; 'One study found' is an independent clause, but 'that students...' is a dependent noun clause (the object of 'found'), not an independent clause — the semicolon creates an error."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    },
+    {
+      "id": "eng-p03-q10",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 3,
+      "passage_id": "eng-p03",
+      "stem": "The writer is considering keeping or deleting the final sentence of the third paragraph: '{10}The economic benefits are also notable: fewer car accidents among sleep-deprived teen drivers save communities millions of dollars annually.{10}' Should the writer keep this sentence?",
+      "choices": [
+        "NO — the economic argument is a distraction from the essay's focus on student health and academic performance.",
+        "NO — the sentence contains a grammatical error ('fewer car accidents...save') that should be corrected before the sentence can be kept.",
+        "YES — but only if it is moved to its own paragraph, since it introduces an argument significant enough to merit extended development.",
+        "YES — it broadens the essay's appeal by demonstrating that later start times benefit the wider community, not just students, strengthening the case for readers who may not have children in school."
+      ],
+      "answer_index": 3,
+      "explanation": "The sentence extends the benefits argument to community safety, which is relevant to policymakers and community members who are not parents of students. Choice D correctly identifies this rhetorical function. Choice A is wrong — traffic safety is directly linked to teen health and behavior, not a distraction. Choice B is wrong — 'fewer car accidents...save' is grammatically correct ('accidents' is plural, so 'save' is correct). Choice C misjudges whether the point needs its own paragraph; a one-sentence extension of the benefits argument fits well here.",
+      "distractor_rationales": [
+        "Choice A: Fewer car accidents among teen drivers is a direct consequence of better-rested adolescents — it is not separate from the health argument but an extension of it into the public-safety domain.",
+        "Choice B: 'Fewer car accidents...save' is grammatically correct — the plural subject 'car accidents' takes the plural verb 'save.' There is no grammatical error to correct.",
+        "Choice C: While the economic argument could be developed further, a single illustrative sentence does not require its own paragraph; adding it concisely to the existing benefits paragraph is a standard and effective rhetorical move."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "Choice B is a trap distractor — confirms the passage text correctly uses 'save' (plural verb) with 'car accidents' (plural subject). Human reviewer: double-check subject-verb agreement in source passage text.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T04:00:00Z"
+    }
+  ]
+}

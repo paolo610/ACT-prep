@@ -1,0 +1,326 @@
+{
+  "passage": {
+    "id": "eng-p02",
+    "section": "english",
+    "genre": "narrative",
+    "text": "When I first told my mother I wanted to run a marathon, she laughed. Not out of cruelty, but because {1}I had never run farther then two miles in my entire life{1}. I was sixteen years old, {2}out of shape and lazy{2}, and the closest I came to athletic discipline was an occasional half-hearted jog around our neighborhood.\n\n{3}Despite these obstacles however{3}, I signed up for a training program at the local recreation center. My coach, a retired distance runner named Mr. Reyes, designed a schedule that started with short runs and gradually increased the distance each week. He said the key was consistency—showing up every day, whether it rained or not, whether I felt tired or not, whether I was sore or not.\n\n{5}Running slowly at first, the weeks passed and I found my pace{5}. By the third month, I could complete ten miles without stopping. I felt stronger than I ever had. My lungs, {6}which I had always assumed were weak and incapable of sustained effort{6}, began to feel like engines.\n\nThe morning of the race was cold and dark. {7}I stood at the starting line and I was terrified{7}. Around me, hundreds of runners stretched and chatted in low voices. Mr. Reyes caught my eye from the sideline and nodded—a small gesture, but {8}it was enough to reassure me and give me confidence and courage{8}.\n\nI did not win. I did not even finish in the top half. But when I crossed that finish line, {9}bawling like a big baby{9}, I understood something I could not have learned from a book: that the body can endure more than the mind believes. {10}The race taught me that discipline and discomfort are not enemies of growth but its engines.{10}",
+    "word_count": 288,
+    "graphics": null,
+    "question_ids": [
+      "eng-p02-q01",
+      "eng-p02-q02",
+      "eng-p02-q03",
+      "eng-p02-q04",
+      "eng-p02-q05",
+      "eng-p02-q06",
+      "eng-p02-q07",
+      "eng-p02-q08",
+      "eng-p02-q09",
+      "eng-p02-q10"
+    ],
+    "source": "original",
+    "created_at": "2026-07-11T02:30:00Z"
+  },
+  "questions": [
+    {
+      "id": "eng-p02-q01",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Usage",
+      "difficulty": 2,
+      "passage_id": "eng-p02",
+      "stem": "Which of the following is the best version of the underlined portion '{1}I had never run farther then two miles in my entire life{1}'?",
+      "choices": [
+        "NO CHANGE: farther then two miles",
+        "further than two miles",
+        "farther than two miles",
+        "further then two miles"
+      ],
+      "answer_index": 2,
+      "explanation": "'Than' is the correct word in comparisons ('more than,' 'farther than'). 'Then' indicates time sequence ('first this, then that'). 'Farther' is preferred for measurable physical distances (miles), while 'further' is typically used for abstract or figurative extension. The correct version is 'farther than two miles.'",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE — 'farther then'): Confuses 'then' (time sequence: first this, then that) with 'than' (comparison); 'then' is wrong in a comparative structure.",
+        "Choice B ('further than'): Uses the correct comparative word 'than' but the wrong distance word: in standard American English, 'farther' is preferred for measurable physical distances; 'further' is used for figurative extension.",
+        "Choice D ('further then'): Combines both errors — the wrong distance word ('further') and the wrong comparative word ('then')."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q02",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 4,
+      "passage_id": "eng-p02",
+      "stem": "The writer is considering deleting the phrase '{2}out of shape and lazy{2}' from the first paragraph. Should the writer keep or delete this phrase?",
+      "choices": [
+        "Keep it — it provides two specific and distinct characterizations (physical condition and motivation) that help explain why a marathon attempt was surprising and makes the narrator's eventual success more dramatic.",
+        "Keep it — the phrase establishes the humorous tone that the writer sustains throughout the essay.",
+        "Delete it — the phrase is self-deprecating to a degree that would undermine the narrator's credibility with readers.",
+        "Delete it — the rest of the sentence already establishes that the narrator was not athletic, making this description redundant."
+      ],
+      "answer_index": 0,
+      "explanation": "The phrase 'out of shape and lazy' adds two distinct pieces of information: (1) the narrator's physical condition, and (2) her lack of motivation. Together, these raise the narrative stakes — the transformation from unfit and unmotivated to marathon finisher is more impressive. Choice D is the strongest distractor, but 'the occasional half-hearted jog' describes activity level, not physical condition or motivation specifically; the phrase is not redundant.",
+      "distractor_rationales": [
+        "Choice B: The essay's tone is reflective and earnest throughout, not primarily humorous; the phrase does not set up sustained comedy — it characterizes the narrator's genuine starting point.",
+        "Choice C: First-person narrators frequently use self-deprecation to build relatability; this phrase invites the reader to identify with the narrator's imperfect starting point rather than undermining credibility.",
+        "Choice D: 'The closest I came to athletic discipline was an occasional half-hearted jog' describes how rarely the narrator exercised, but 'out of shape and lazy' adds the narrator's physical state ('out of shape') and motivational state ('lazy') — two distinct characterizations the prior sentence does not cover."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — Choice D is a strong distractor. Human reviewer: confirm that 'out of shape and lazy' adds information not captured by the surrounding text.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q03",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 1,
+      "passage_id": "eng-p02",
+      "stem": "Which of the following is the best version of the underlined portion '{3}Despite these obstacles however{3}'?",
+      "choices": [
+        "NO CHANGE: Despite these obstacles however",
+        "Despite these obstacles; however",
+        "Despite these obstacles, however,",
+        "Despite these obstacles, however"
+      ],
+      "answer_index": 2,
+      "explanation": "When 'however' is used as a parenthetical conjunctive adverb in the middle of a sentence, it must be enclosed by commas on both sides: 'Despite these obstacles, however, I signed up...' Choice D supplies only the first comma, leaving 'however' without its closing delimiter. Choice A has no punctuation. Choice B uses a semicolon, which is only appropriate when 'however' begins a new independent clause.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'However' as a parenthetical adverb requires commas on both sides; without any commas, it is not properly set off from the surrounding text.",
+        "Choice B (semicolon): A semicolon before 'however' is appropriate only when it introduces a new independent clause (e.g., 'The task was hard; however, she succeeded'). Here, 'Despite these obstacles' is a prepositional phrase, not an independent clause — a semicolon creates a fragment.",
+        "Choice D (comma before but not after 'however'): Provides the opening comma correctly but omits the closing comma, leaving 'however' without its second delimiter — still incorrect parenthetical punctuation."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q04",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Organization, Unity & Cohesion",
+      "difficulty": 3,
+      "passage_id": "eng-p02",
+      "stem": "The writer wants to add the following sentence to the paragraph that begins 'Running slowly at first': 'Some days I wanted to quit entirely.' Where in that paragraph would this sentence most logically fit?",
+      "choices": [
+        "At the beginning of the paragraph, before 'Running slowly at first, the weeks passed'",
+        "After the second sentence, after '...ten miles without stopping'",
+        "After the first sentence, after '...I found my pace'",
+        "After the third sentence, after '...I felt stronger than I ever had'"
+      ],
+      "answer_index": 2,
+      "explanation": "The proposed sentence introduces a low point in the narrator's experience. The first sentence of the paragraph ('Running slowly at first, the weeks passed and I found my pace') describes the gradual progress of early training. 'Some days I wanted to quit entirely' most logically follows that sentence as a complication during that difficult early phase — and then the second sentence ('By the third month, I could complete ten miles') provides the turn toward success, creating a satisfying contrast.",
+      "distractor_rationales": [
+        "Choice A (before the paragraph): Placing the desire to quit before introducing the training period leaves the sentence without narrative context — the reader doesn't yet know what might be difficult enough to inspire thoughts of quitting.",
+        "Choice B (after sentence 2): After 'By the third month, I could complete ten miles without stopping,' the paragraph is describing success; inserting a desire to quit at this point contradicts the emotional arc and feels out of place.",
+        "Choice D (after sentence 3): 'I felt stronger than I ever had' is a statement of peak confidence — placing a quitting impulse here directly undermines the paragraph's positive momentum and disrupts the logical sequence."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q05",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Sentence Structure",
+      "difficulty": 3,
+      "passage_id": "eng-p02",
+      "stem": "Which of the following is the best version of the underlined portion '{5}Running slowly at first, the weeks passed and I found my pace{5}'?",
+      "choices": [
+        "NO CHANGE: Running slowly at first, the weeks passed and I found my pace",
+        "As I ran slowly at first, the weeks passed and I found my pace",
+        "The weeks passed slowly at first as I found my pace",
+        "Running slowly at first had the weeks pass, and I found my pace"
+      ],
+      "answer_index": 1,
+      "explanation": "The original sentence contains a dangling modifier: 'Running slowly at first' is a participial phrase that must logically modify the subject of the main clause. The subject is 'the weeks,' but weeks cannot run — the narrator runs. Choice B fixes the error by replacing the dangling participial phrase with a subordinate clause that clearly places the narrator ('I') as the one running slowly.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'Running slowly at first' modifies 'the weeks,' but weeks are incapable of running — this is a dangling modifier error.",
+        "Choice C ('The weeks passed slowly at first'): Restructures the sentence so that the weeks (not the narrator) are 'slow at first,' which changes the intended meaning; the slowness belongs to the narrator's running pace, not to the passage of time.",
+        "Choice D ('Running slowly at first had the weeks pass'): Grammatically incorrect; 'had the weeks pass' is an awkward causative construction that does not resolve the dangling modifier and makes the sentence harder to parse."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q06",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 4,
+      "passage_id": "eng-p02",
+      "stem": "The writer is considering deleting the parenthetical phrase '{6}which I had always assumed were weak and incapable of sustained effort{6}' from the sentence about the narrator's lungs. Should the writer keep or delete this phrase?",
+      "choices": [
+        "Keep it — it shows the narrator's transformation by recalling her prior self-doubt, giving the image of her lungs 'feeling like engines' its emotional power through contrast.",
+        "Keep it — it provides important information about the narrator's medical history that explains why her training was difficult.",
+        "Delete it — the phrase makes the sentence unnecessarily long, and concise writing is always preferable in a personal narrative.",
+        "Delete it — the narrator's self-doubt is fully established in the first paragraph, making this reference to her lungs a redundant restatement."
+      ],
+      "answer_index": 0,
+      "explanation": "The parenthetical creates a before/after contrast within a single sentence: the lungs that the narrator 'always assumed were weak' now 'feel like engines.' This contrast is the rhetorical heart of the sentence and is most effective when the original assumption is stated. Removing the phrase strips the contrast and leaves only the result, losing the narrative impact. Choice D is the strongest distractor, but 'weak lungs' is a specific physiological belief distinct from the general 'out of shape and lazy' characterization.",
+      "distractor_rationales": [
+        "Choice B: The phrase expresses the narrator's subjective prior belief ('I had always assumed'), not a medical diagnosis or factual health claim — no medical information is conveyed.",
+        "Choice C: Length alone is not justification for deletion; the parenthetical earns its length by doing rhetorical work (setting up the contrast). 'Always preferable' is too prescriptive a rule.",
+        "Choice D: The first paragraph establishes general unfitness ('out of shape and lazy'), but 'weak and incapable of sustained effort' applied specifically to the lungs is a new, distinct detail — not a repetition of the earlier characterization."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — Choice D is a strong distractor. Human reviewer: confirm the lung-specific belief adds new information beyond the first paragraph.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q07",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 1,
+      "passage_id": "eng-p02",
+      "stem": "Which of the following is the best version of the underlined portion '{7}I stood at the starting line and I was terrified{7}'?",
+      "choices": [
+        "NO CHANGE: I stood at the starting line and I was terrified",
+        "I stood at the starting line, and I was terrified",
+        "I stood at the starting line; and I was terrified",
+        "I stood at the starting line, and, I was terrified"
+      ],
+      "answer_index": 1,
+      "explanation": "When a coordinating conjunction ('and') joins two independent clauses, a comma must precede the conjunction. 'I stood at the starting line' and 'I was terrified' are both independent clauses, so the correct form is 'I stood at the starting line, and I was terrified.'",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): Omits the comma required before 'and' when it joins two independent clauses in a compound sentence.",
+        "Choice C (semicolon + 'and'): A semicolon already functions as a conjunction between two independent clauses; adding 'and' after a semicolon is nonstandard and creates redundant punctuation.",
+        "Choice D (comma after 'and'): Inserts an additional comma after the conjunction itself, which incorrectly separates 'and' from the clause it introduces and creates an awkward, unnecessary pause."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q08",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Clarity & Concision",
+      "difficulty": 3,
+      "passage_id": "eng-p02",
+      "stem": "Which of the following is the best version of the underlined portion '{8}it was enough to reassure me and give me confidence and courage{8}'?",
+      "choices": [
+        "NO CHANGE: it was enough to reassure me and give me confidence and courage",
+        "it was enough to reassure me",
+        "it gave me all the confidence, courage, and reassurance I needed",
+        "it calmed me down, gave me confidence, and filled me with courage"
+      ],
+      "answer_index": 1,
+      "explanation": "The original phrase lists three related feelings — being 'reassured,' given 'confidence,' and given 'courage' — that all describe the same emotional shift: feeling less afraid. Choice B keeps only 'reassure me,' which concisely captures all three. Choices C and D are longer and no less redundant than the original.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'Reassure me,' 'give me confidence,' and 'give me courage' all express the same shift from fear to calm — stacking them creates redundancy rather than adding meaningful emphasis.",
+        "Choice C: Restates all three elements (confidence, courage, reassurance) with the addition of 'all the...I needed,' making the phrase longer while remaining just as redundant.",
+        "Choice D: Expands the list into three separate clauses ('calmed me down, gave me confidence, filled me with courage'), maximizing wordiness and still repeating the same idea three times."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q09",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Style",
+      "difficulty": 4,
+      "passage_id": "eng-p02",
+      "stem": "Which of the following best replaces the underlined phrase '{9}bawling like a big baby{9}' in order to match the reflective, literary tone of the surrounding passage?",
+      "choices": [
+        "NO CHANGE: bawling like a big baby",
+        "very emotional and teary-eyed",
+        "sobbing out of control",
+        "weeping with exhaustion and relief"
+      ],
+      "answer_index": 3,
+      "explanation": "The passage's surrounding sentences are reflective and literary: 'I understood something I could not have learned from a book' and 'the body can endure more than the mind believes.' The phrase 'bawling like a big baby' is colloquial and inconsistent with this tone. Choice D, 'weeping with exhaustion and relief,' is precise (specifying both physical and emotional causes) and matches the passage's elevated, introspective register.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE — 'bawling like a big baby'): The simile is informal and colloquial, clashing with the reflective, analytical tone established in the passage's surrounding sentences.",
+        "Choice B ('very emotional and teary-eyed'): 'Very emotional' is vague and informal; 'teary-eyed' lacks the emotional depth of 'weeping,' and neither word conveys WHY the narrator was crying — a crucial detail that Choice D captures.",
+        "Choice C ('sobbing out of control'): More intense than 'bawling' but still imprecise; 'out of control' is informal, and the phrase omits the emotional explanation ('exhaustion and relief') that makes the image meaningful in context."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tests register/tone awareness. Human reviewer: confirm 'weeping with exhaustion and relief' best matches the passage's reflective voice.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    },
+    {
+      "id": "eng-p02-q10",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Organization, Unity & Cohesion",
+      "difficulty": 3,
+      "passage_id": "eng-p02",
+      "stem": "The writer is considering whether to keep or delete the final sentence of the essay: '{10}The race taught me that discipline and discomfort are not enemies of growth but its engines.{10}' Should this sentence be kept?",
+      "choices": [
+        "NO — the final sentence is redundant because the previous sentence ('the body can endure more than the mind believes') already delivers the essay's central lesson.",
+        "NO — the sentence is too abstract; personal narratives should always end with a concrete, sensory image rather than a philosophical statement.",
+        "YES — the sentence reintroduces Mr. Reyes, bringing the essay's central relationship to a satisfying close.",
+        "YES — it provides strong thematic closure by naming the specific values — discipline and discomfort — that drove the narrator's growth, and the 'engines' metaphor deliberately echoes the lung-as-engine image from paragraph 3."
+      ],
+      "answer_index": 3,
+      "explanation": "The final sentence extends the prior insight ('the body can endure more than the mind believes') by naming its specific agents: 'discipline and discomfort.' It also echoes the 'engines' image used to describe the narrator's lungs in paragraph 3 — a deliberate callback that creates thematic unity. These two functions (precision and resonance) justify keeping the sentence. Choice A is the strongest distractor, but the sentences are not redundant: they make complementary, not identical, claims.",
+      "distractor_rationales": [
+        "Choice A: The prior sentence says the body can endure what the mind doubts — a claim about physical resilience. This sentence names the *means* by which resilience is built (discipline and discomfort) — a distinct and more specific claim, not a restatement.",
+        "Choice B: Applying a categorical rule ('always end with a concrete image') is overly prescriptive; literary personal narratives often end with a reflective or philosophical statement, especially when grounded in a concrete experience.",
+        "Choice C: Mr. Reyes appears in paragraph 4 and is not mentioned in the final sentence, which focuses on an abstract lesson — the sentence does not serve this function."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "Choice A is a strong distractor. Human reviewer: confirm the two final sentences make distinct (not redundant) claims.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T02:30:00Z"
+    }
+  ]
+}

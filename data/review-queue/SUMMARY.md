@@ -1,6 +1,6 @@
 # Review Queue Summary — AceProof Phase 1
 
-**Last updated:** 2026-07-11 (Night 1)
+**Last updated:** 2026-07-11 (Night 1 — after math batches 001+002, English passages 001+002)
 
 ---
 
@@ -8,8 +8,8 @@
 
 | Section | Full-section quota | Tonight's target | Status |
 |---------|-------------------|-----------------|--------|
-| Math    | 45 questions      | 45              | In progress |
-| English | 50 questions      | 50 (5 passages) | In progress |
+| Math    | 45 questions      | 45              | 35/45 — 10 remaining |
+| English | 50 questions      | 50 (5 passages) | 20/50 — 3 passages remaining |
 | Reading | 36 questions      | 0 (future night)| Not started |
 | Science | 40 questions      | 0 (future night)| Not started |
 
@@ -17,62 +17,95 @@
 
 ## Queue Counts (running)
 
-### Math — Preparing for Higher Math
-| Subskill | Easy (1–2) | Medium (3) | Hard (4–5) | Total | Target |
-|----------|-----------|-----------|-----------|-------|--------|
-| Algebra | 1 | 1 | 1 | 3 | 8 |
-| Functions | 1 | 1 | 1 | 3 | 7 |
-| Geometry | 1 | 1 | 1 | 3 | 7 |
-| Statistics & Probability | 1 | 1 | 1 | 3 | 7 |
-| Number & Quantity | 1 | 1 | 1 | 3 | 7 |
-| **PHM Subtotal** | **5** | **5** | **5** | **15** | **36** |
+### Math — Preparing for Higher Math (PHM)
 
-### Math — Integrating Essential Skills (Modeling)
-| Subskill | Easy | Medium | Hard | Total | Target |
-|----------|------|--------|------|-------|--------|
-| Various (rate/ratio/avg) | 1 | 3 | 1 | 5 | 9 |
-| **IES Subtotal** | **1** | **3** | **1** | **5** | **9** |
+| Subskill | Easy (1–2) | Medium (3) | Hard (4–5) | Total | Target | Remaining |
+|----------|-----------|-----------|-----------|-------|--------|-----------|
+| Algebra | 1 | 3 | 2 | 6 | 8 | 2 |
+| Functions | 1 | 3 | 1 | 5 | 7 | 2 |
+| Geometry | 2 | 2 | 1 | 5 | 7 | 2 |
+| Statistics & Probability | 2 | 2 | 1 | 5 | 7 | 2 |
+| Number & Quantity | 1 | 2 | 2 | 5 | 7 | 2 |
+| **PHM Subtotal** | **7** | **12** | **7** | **26** | **36** | **10** |
+
+### Math — Integrating Essential Skills (IES / Modeling)
+
+| Subskill | Easy | Medium | Hard | Total | Target | Remaining |
+|----------|------|--------|------|-------|--------|-----------|
+| Rate, ratio, avg, percent | 4 | 4 | 1 | 9 | 9 | 0 ✓ |
+| **IES Subtotal** | **4** | **4** | **1** | **9** | **9** | **0** |
 
 ### Math Totals
-| Difficulty | Count | Target | % |
-|-----------|-------|--------|---|
-| Easy (1–2) | 6 | 14 | 43% |
-| Medium (3) | 8 | 20 | 40% |
-| Hard (4–5) | 6 | 11 | 55% |
-| **Total** | **20** | **45** | **44%** |
 
-### English — Passage 1 complete (10 questions)
+| Difficulty | Count | Target | Gap |
+|-----------|-------|--------|-----|
+| Easy (1–2) | 10 | 14 | 4 |
+| Medium (3) | 17 | 20 | 3 |
+| Hard (4–5) | 8 | 11 | 3 |
+| **Total** | **35** | **45** | **10** |
 
-**Passage eng-p01:** "Feeding the City" — informational, 322 words
-
-| Category | Easy | Medium | Hard | Total | Target |
-|----------|------|--------|------|-------|--------|
-| Production of Writing | 0 | 3 | 2 | 5 | 20 |
-| Conventions of Standard English | 2 | 2 | 0 | 4 | 20 |
-| Knowledge of Language | 1 | 0 | 1 | 2 | 10 |
-| **Passage 1 total** | **3** | **5** | **3** | **10** | — |
-| **Running total** | **3** | **5** | **3** | **10** | **50** |
-
-Category distribution for Passage 1: PoW 50%, CSE 40%, KoL 20% (PoW is slightly over 40% target — next passage should weight CSE more heavily).
+**Next math batch needed:** 10 questions (4 easy, 3 medium, 3 hard) — 2 per PHM subskill, IES complete.
 
 ---
 
-## Answer Position Distribution (Math batch 1)
+### English
 
-| Position | Count | % | Target |
-|---------|-------|---|--------|
-| A (0) | 5 | 25% | ~25% ✓ |
-| B (1) | 6 | 30% | ~25% |
-| C (2) | 5 | 25% | ~25% ✓ |
-| D (3) | 4 | 20% | ~25% |
+| Category | Passage 1 (E/M/H) | Passage 2 (E/M/H) | Running Total | Target |
+|----------|-------------------|-------------------|---------------|--------|
+| Production of Writing | 0/3/2 = 5 | 0/4/2 = 6 | 11 | 20 |
+| Conventions of Standard English | 2/2/0 = 4 | 3/1/0 = 4 | 8 | 20 |
+| Knowledge of Language | 1/0/1 = 2 | 0/1/1 = 2 | 4 | 10 |
+| **Passage total** | **3/5/2 = 10** | **3/4/3 = 10** | **20** | **50** |
 
-No clustering flag triggered (no position > 50%).
+**Category distribution (running):** PoW 55% (11/20), CSE 40% (8/20), KoL 20% (4/20)  
+⚠ PoW is running 5% over target. Passage 3 should weight CSE more: target CSE=5, PoW=3, KoL=2.
+
+**Difficulty distribution (running English, 20 questions):**
+
+| Difficulty | Count | Target | Gap |
+|-----------|-------|--------|-----|
+| Easy (1–2) | 6 | 15 | 9 |
+| Medium (3) | 9 | 23 | 14 |
+| Hard (4–5) | 5 | 12 | 7 |
+
+#### Passage index
+
+| File | Passage ID | Title | Genre | Words | Questions |
+|------|-----------|-------|-------|-------|-----------|
+| eng-passage-001.json | eng-p01 | "Feeding the City" | Informational | 322 | 10 |
+| eng-passage-002.json | eng-p02 | "The First Race" | Narrative | 288 | 10 |
+
+---
+
+## Answer Position Distribution
+
+### Math — Batches 001 + 002 (35 questions)
+
+| Position | Count | % | Flag? |
+|---------|-------|---|-------|
+| A (0) | 9 | 26% | — |
+| B (1) | 11 | 31% | — |
+| C (2) | 9 | 26% | — |
+| D (3) | 6 | 17% | — |
+
+D is slightly under-represented (17%). Adjust in math batch 3: ensure ≥2 D-position answers.
+
+### English — Passages 001 + 002 (20 questions)
+
+| Position | Count | % | Flag? |
+|---------|-------|---|-------|
+| A (0) | 5 | 25% | — |
+| B (1) | 7 | 35% | — |
+| C (2) | 4 | 20% | — |
+| D (3) | 4 | 20% | — |
+
+B is slightly over. Adjust in passages 3–5.
 
 ---
 
 ## Validator Flags
 
-*(Populated after validate.ts run. Note: ts-node not confirmed installed — see NIGHT-LOG.md)*
+*(Populated after `npm install` and `npm run validate:queue` run. Validator written; ts-node not yet confirmed installed.)*
 
 | Flag Type | Count | Items |
 |-----------|-------|-------|
@@ -82,25 +115,30 @@ No clustering flag triggered (no position > 50%).
 
 ## Files in Queue
 
-| File | Questions | Section | Passage |
-|------|-----------|---------|---------|
-| math-batch-001.json | 20 | Math | None (standalone) |
-| eng-passage-001.json | 10 | English | eng-p01 "Feeding the City" (322 words) |
-| **Total** | **30** | — | — |
+| File | Questions | Section | Notes |
+|------|-----------|---------|-------|
+| math-batch-001.json | 20 | Math | Standalone, PHM+IES |
+| math-batch-002.json | 15 | Math | Standalone, PHM+IES; IES now complete |
+| eng-passage-001.json | 10 | English | eng-p01 "Feeding the City" |
+| eng-passage-002.json | 10 | English | eng-p02 "The First Race" |
+| **Total** | **55** | — | — |
 
 ---
 
 ## Human Review Priority
 
-1. **Math Hard items (6 questions):** math-003, math-006, math-009, math-012, math-015, math-018 — highest risk of dual-defensible or unverifiable answers. Review these first.
-2. **English Hard items (3 questions):** eng-p01-q04, eng-p01-q06, eng-p01-q08 — org/choice questions with strong distractors. Especially q06 (keep/delete transition) and q08 (NO CHANGE as correct).
-3. **Modeling items (math-016 through math-020):** Verify units and real-world plausibility.
-4. **All items:** Confirm distractor rationales name a genuine, predictable student error.
+1. **Math Hard items (8 items):** math-003, math-006, math-009, math-012, math-015, math-018, math-023, math-031 — highest risk of dual-defensible answers or answers not derivable. Review first.
+2. **English Hard items (5 items):** eng-p01-q04, eng-p01-q06, eng-p01-q08, eng-p02-q02, eng-p02-q06 — keep/delete questions with strong distractors.
+3. **Tone/register question:** eng-p02-q09 ("bawling like a big baby") — tests register awareness; confirm D is clearly superior in context.
+4. **math-020 (harmonic mean):** Flagged for possible difficulty bump from 3→4. Review in context.
+5. **Modeling items math-016 through math-020, math-027, math-032 through math-035:** Verify units and real-world plausibility.
 
 ---
 
 ## Notes for Reviewer
 
-- Seed set (task 1.5) has NOT been written yet. These questions have no human gold standard to compare against. Quality bar comes from this style guide only.
-- `validate.ts` was written and is ready to run. Install `ts-node` and `glob` via `npm install` before running.
-- Math-020 (harmonic mean / average speed): hard for the "medium" difficulty label — consider bumping to difficulty 4.
+- Seed set (task 1.5) has NOT been written yet. Questions were generated without a human gold standard; style guide is the only quality reference.
+- `validate.ts` is ready. Run `npm install` then `npm run validate:queue` before morning review.
+- Math IES is complete (9/9). Remaining 10 math questions are all PHM (2 per subskill).
+- PoW running 5% over target in English; passage 3 should correct this.
+- D position under-represented in math (17%); correct in batch 3.

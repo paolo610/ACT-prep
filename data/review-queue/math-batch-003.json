@@ -1,0 +1,304 @@
+{
+  "questions": [
+    {
+      "id": "math-036",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Algebra",
+      "difficulty": 2,
+      "passage_id": null,
+      "stem": "Which of the following is equivalent to 4(2x − 3) − 2(x + 1)?",
+      "choices": [
+        "6x − 14",
+        "6x − 10",
+        "10x − 14",
+        "6x + 14"
+      ],
+      "answer_index": 0,
+      "explanation": "Distribute each term: 4(2x−3) = 8x−12; 2(x+1) = 2x+2. Then subtract: (8x−12)−(2x+2) = 8x−12−2x−2 = 6x−14.",
+      "distractor_rationales": [
+        "Choice B (6x−10): Distributes the coefficients correctly (8x−12 and 2x+2) but makes an arithmetic error on the constants, computing −12−2 = −10 instead of −14.",
+        "Choice C (10x−14): Handles the constant correctly but adds the x-terms instead of subtracting: 8x + 2x = 10x rather than 8x − 2x = 6x, ignoring the subtraction sign in front of the second group.",
+        "Choice D (6x+14): Correctly simplifies the x-terms to 6x but treats all constants as positive, computing −12+2=−10 (or neglecting the negative sign altogether), arriving at a positive constant."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-037",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Algebra",
+      "difficulty": 4,
+      "passage_id": null,
+      "stem": "Which of the following describes all values of x that satisfy |2x − 5| < 3?",
+      "choices": [
+        "x < 1 or x > 4",
+        "x ≤ 1 or x ≥ 4",
+        "−4 < x < 4",
+        "1 < x < 4"
+      ],
+      "answer_index": 3,
+      "explanation": "Solve |2x−5|<3 by writing the compound inequality: −3 < 2x−5 < 3. Add 5 to all three parts: 2 < 2x < 8. Divide by 2: 1 < x < 4.",
+      "distractor_rationales": [
+        "Choice A (x<1 or x>4): Reverses the inequality direction — this is the solution to |2x−5|>3 (greater than, not less than). Students often confuse the two cases and write 'or' instead of 'and' for a less-than absolute value inequality.",
+        "Choice B (x≤1 or x≥4): Combines two errors: reverses the inequality type (as in Choice A) and also includes the boundary values, treating a strict inequality (<) as non-strict (≤).",
+        "Choice C (−4<x<4): Results from misreading |2x−5| as |2x|−5, which gives |2x|<8, then −4<x<4 after dividing by 2 — treats the 5 as outside the absolute value bars."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — multiple plausible wrong paths. Human reviewer: confirm Choice A is clearly wrong (solution to |2x−5|>3, not <3).",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-038",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Functions",
+      "difficulty": 2,
+      "passage_id": null,
+      "stem": "If f(x) = x² − 2x + 3, what is f(−1)?",
+      "choices": [
+        "0",
+        "4",
+        "6",
+        "−4"
+      ],
+      "answer_index": 2,
+      "explanation": "Substitute x = −1: f(−1) = (−1)² − 2(−1) + 3 = 1 + 2 + 3 = 6.",
+      "distractor_rationales": [
+        "Choice A (0): Results from a sign error on the middle term — computing −2(−1) as −2 instead of +2, then adding 1−2+3 = 2; alternatively, the student incorrectly applies the negative to the squared term, getting −1−2+3 = 0.",
+        "Choice B (4): Results from omitting the middle term entirely — computing only (−1)² + 3 = 1 + 3 = 4 and treating the −2x term as zero.",
+        "Choice D (−4): Results from applying the negative sign to all three terms indiscriminately: −(1) − 2(1) − 3 = −1 − 2 − 3 = −6, or a similar sign-collapse where every term is treated as negative."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-039",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Functions",
+      "difficulty": 4,
+      "passage_id": null,
+      "stem": "The function f satisfies f(x + 1) = 3x − 2 for all values of x. What is f(7)?",
+      "choices": [
+        "19",
+        "16",
+        "22",
+        "13"
+      ],
+      "answer_index": 1,
+      "explanation": "To find f(7), set x + 1 = 7, so x = 6. Then f(7) = 3(6) − 2 = 18 − 2 = 16. Alternatively, let u = x+1, so x = u−1; f(u) = 3(u−1) − 2 = 3u − 5, and f(7) = 3(7) − 5 = 16.",
+      "distractor_rationales": [
+        "Choice A (19): Substitutes x = 7 directly into 3x − 2 without adjusting for the x + 1 shift: 3(7) − 2 = 19. Student treats f(x+1) = 3x−2 as if it were f(x) = 3x−2.",
+        "Choice C (22): Makes a substitution direction error when re-expressing the function: instead of x = u−1, writes x = u+1, yielding f(u) = 3(u+1)−2 = 3u+1, and f(7) = 3(7)+1 = 22.",
+        "Choice D (13): Correctly identifies x = 6 from setting x+1 = 7, but then incorrectly subtracts 2 from the argument rather than using it as a constant: computes 3(7−2)−2 = 3(5)−2 = 13."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tests function notation with shifted argument. Human reviewer: verify that all three distractors represent genuine, distinct student errors.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-040",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Geometry",
+      "difficulty": 3,
+      "passage_id": null,
+      "stem": "In the coordinate plane, triangle ABC has vertices at A(0, 0), B(6, 0), and C(0, 4). What is the area of triangle ABC?",
+      "choices": [
+        "24",
+        "10",
+        "20",
+        "12"
+      ],
+      "answer_index": 3,
+      "explanation": "Triangle ABC is a right triangle with legs AB = 6 (along the x-axis) and AC = 4 (along the y-axis). Area = ½ × base × height = ½ × 6 × 4 = 12.",
+      "distractor_rationales": [
+        "Choice A (24): Computes base × height without the ½ factor: 6 × 4 = 24. Student applies the rectangle area formula rather than the triangle area formula.",
+        "Choice B (10): Adds the two legs instead of computing area: 6 + 4 = 10. Student confuses area with the sum of two sides.",
+        "Choice C (20): Averages the base and height before multiplying — computing ½ × (6+4) × 4 = ½ × 10 × 4 = 20 — treating it as a trapezoid rather than a triangle."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-041",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Geometry",
+      "difficulty": 4,
+      "passage_id": null,
+      "stem": "A ladder 10 feet long leans against a vertical wall. If the base of the ladder is 8 feet from the wall, how many feet high up the wall does the top of the ladder reach?",
+      "choices": [
+        "36",
+        "2",
+        "6",
+        "√164"
+      ],
+      "answer_index": 2,
+      "explanation": "The ladder, wall, and ground form a right triangle. By the Pythagorean theorem: 8² + h² = 10². So 64 + h² = 100, h² = 36, h = 6 feet.",
+      "distractor_rationales": [
+        "Choice A (36): Finds h² = 36 correctly but reports h² instead of h — omits the final step of taking the square root.",
+        "Choice B (2): Subtracts the two given lengths instead of applying the Pythagorean theorem: 10 − 8 = 2. Student does not recognize this as a right-triangle problem.",
+        "Choice D (√164): Adds the squares instead of subtracting: √(10² + 8²) = √(100 + 64) = √164. Student computes the hypotenuse of a triangle where the legs are 10 and 8, reversing which side is the hypotenuse."
+      ],
+      "calculator_allowed": true,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — Choice D (√164 ≈ 12.8) is a plausible answer if student swaps legs and hypotenuse. Human reviewer: confirm 10 is clearly the hypotenuse in the problem setup.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-042",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Statistics & Probability",
+      "difficulty": 2,
+      "passage_id": null,
+      "stem": "A student recorded the following test scores: 72, 85, 85, 91, 63, 77. What is the range of these scores?",
+      "choices": [
+        "28",
+        "63",
+        "85",
+        "91"
+      ],
+      "answer_index": 0,
+      "explanation": "Range = maximum − minimum = 91 − 63 = 28.",
+      "distractor_rationales": [
+        "Choice B (63): Student reports the minimum value of the data set rather than computing the difference between maximum and minimum.",
+        "Choice C (85): Student reports the mode (the most frequently occurring value) rather than the range.",
+        "Choice D (91): Student reports the maximum value of the data set rather than computing max minus min."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-043",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Statistics & Probability",
+      "difficulty": 4,
+      "passage_id": null,
+      "stem": "A bag contains 3 red marbles and 5 blue marbles. Two marbles are drawn one at a time without replacement. What is the probability that both marbles drawn are red?",
+      "choices": [
+        "9/64",
+        "3/8",
+        "1/28",
+        "3/28"
+      ],
+      "answer_index": 3,
+      "explanation": "P(first red) = 3/8. After one red is removed, P(second red | first red) = 2/7. So P(both red) = (3/8)(2/7) = 6/56 = 3/28.",
+      "distractor_rationales": [
+        "Choice A (9/64): Computes (3/8)² = 9/64, treating the draws as independent (with replacement). Student ignores 'without replacement' and does not adjust the second probability.",
+        "Choice B (3/8): Computes only the probability of the first draw being red and stops — does not multiply by the conditional probability of the second draw.",
+        "Choice C (1/28): Correctly sets up P = (3/8)(n/7) for the second draw but uses n = 1 instead of n = 2 — reduces the red count to 1 after the first draw, then does not compute the remaining reds accurately."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — without-replacement conditional probability. Human reviewer: verify that 3/28 is fully simplified from 6/56 and confirm all distractor paths are distinct.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-044",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Number & Quantity",
+      "difficulty": 2,
+      "passage_id": null,
+      "stem": "What is the value of 2 + 3² × 4 − 10?",
+      "choices": [
+        "16",
+        "28",
+        "36",
+        "90"
+      ],
+      "answer_index": 1,
+      "explanation": "Follow order of operations (PEMDAS). Exponent first: 3² = 9. Then multiply: 9 × 4 = 36. Then add and subtract left to right: 2 + 36 − 10 = 28.",
+      "distractor_rationales": [
+        "Choice A (16): Confuses the exponent with multiplication — computes 3² as 3 × 2 = 6 instead of 9, then evaluates 2 + 6 × 4 − 10 = 2 + 24 − 10 = 16.",
+        "Choice C (36): Correctly computes 3² × 4 = 36 but stops there, failing to include the +2 and −10 operations: reports 36 as the answer instead of 28.",
+        "Choice D (90): Ignores order of operations and evaluates left to right: (2 + 3)² = 25, then 25 × 4 = 100, then 100 − 10 = 90."
+      ],
+      "calculator_allowed": false,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    },
+    {
+      "id": "math-045",
+      "section": "math",
+      "reporting_category": "Preparing for Higher Math",
+      "subskill": "Number & Quantity",
+      "difficulty": 4,
+      "passage_id": null,
+      "stem": "If log₂(x) = 5, what is the value of x?",
+      "choices": [
+        "32",
+        "7",
+        "25",
+        "10"
+      ],
+      "answer_index": 0,
+      "explanation": "log₂(x) = 5 means 2⁵ = x. So x = 32.",
+      "distractor_rationales": [
+        "Choice B (7): Adds the base and the exponent: 2 + 5 = 7. Student does not convert the logarithmic form to exponential form and instead combines the two numbers arithmetically.",
+        "Choice C (25): Squares the exponent: 5² = 25. Student may confuse log₂(x) = 5 with x = 5², swapping the relationship between base, exponent, and result.",
+        "Choice D (10): Multiplies the base by the exponent: 2 × 5 = 10. Student treats the base as a multiplier rather than the base of a power, missing the definition of the logarithm."
+      ],
+      "calculator_allowed": true,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — tests logarithm definition. Human reviewer: confirm that log₂(x)=5 requires only converting to exponential form and that no calculator trick makes a wrong answer appear plausible.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T03:30:00Z"
+    }
+  ]
+}

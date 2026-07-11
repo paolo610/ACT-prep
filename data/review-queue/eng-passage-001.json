@@ -1,0 +1,326 @@
+{
+  "passage": {
+    "id": "eng-p01",
+    "section": "english",
+    "genre": "informational",
+    "text": "{1}In recent years urban farming{1} has transformed the rooftops, vacant lots, and community gardens of cities worldwide. This movement—broadly called urban agriculture—gives residents the ability to grow their own food, reduce transportation costs, and reconnect with natural growing cycles.\n\nOne significant advantage of urban agriculture is that it shortens supply chains and reduces \"food miles.\" When vegetables travel thousands of miles from farm to plate, they consume fuel and often arrive with reduced nutritional value. {2}Local growing eliminates much of this waste, and this creates a path to fresher produce{2} for consumers who might otherwise have few affordable options.\n\nIn neighborhoods classified as \"food deserts,\" where supermarkets {3}are scarce or sometimes even completely nonexistent{3}, urban farms have become a critical resource. Community plots offer fresh vegetables at prices below those at specialty grocers, making urban agriculture a matter of public health as much as an environmental one.\n\nSkeptics of urban farming argue that rooftop gardens require substantial upfront investment. Waterproofing membranes, structural reinforcements, and irrigation systems must be installed before a single seed is planted. In some cases, startup costs {5}has exceeded{5} the market value of food produced over several growing seasons. Researchers have noted that the high initial cost frequently discourages smaller community groups from launching their own programs.\n\n{6}Despite these challenges, many cities have found creative funding solutions{6}. Public grants, community partnerships, and tax incentives have enabled programs in cities such as Chicago, Detroit, and Singapore. Participants in urban farming programs {7}report increased social connection, stronger community ties, and a heightened sense of purpose{7}.\n\nLooking ahead, vertical farming technology—which allows crops to grow on stacked indoor shelves under artificial light—{8}promises to multiply yields enormously{8}. Researchers estimate that one vertical acre can produce the equivalent of ten to twenty conventional acres. {9}If these projections prove accurate urban agriculture{9} could play an increasingly important role in feeding cities worldwide. However, realizing this potential will require sustained investment from both governments and private organizations. {10}This coordinated approach will be essential if urban agriculture is to transition from a niche movement to a mainstream food source.{10}",
+    "word_count": 322,
+    "graphics": null,
+    "question_ids": [
+      "eng-p01-q01",
+      "eng-p01-q02",
+      "eng-p01-q03",
+      "eng-p01-q04",
+      "eng-p01-q05",
+      "eng-p01-q06",
+      "eng-p01-q07",
+      "eng-p01-q08",
+      "eng-p01-q09",
+      "eng-p01-q10"
+    ],
+    "source": "original",
+    "created_at": "2026-07-11T01:00:00Z"
+  },
+  "questions": [
+    {
+      "id": "eng-p01-q01",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 1,
+      "passage_id": "eng-p01",
+      "stem": "In context, which of the following is the best version of the underlined portion '{1}In recent years urban farming{1}'?",
+      "choices": [
+        "NO CHANGE: In recent years urban farming",
+        "In recent years, urban farming",
+        "In recent years; urban farming",
+        "In recent years—urban farming,"
+      ],
+      "answer_index": 1,
+      "explanation": "An introductory prepositional phrase ('In recent years') must be followed by a comma before the main clause. 'In recent years, urban farming has transformed...' is correct. Choice C uses a semicolon, which joins two independent clauses — 'In recent years' is not an independent clause. Choice D's em dash is inappropriate for a simple introductory phrase.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): Omits the comma required after an introductory phrase, running the phrase directly into the main clause.",
+        "Choice C (semicolon): Uses a semicolon to separate a subordinate phrase from the main clause; semicolons must join two independent clauses.",
+        "Choice D (em dash + trailing comma): Uses punctuation that signals a dramatic parenthetical or list, not a simple introductory phrase."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q02",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Sentence Structure",
+      "difficulty": 3,
+      "passage_id": "eng-p01",
+      "stem": "Which of the following is the best version of the underlined portion '{2}Local growing eliminates much of this waste, and this creates a path to fresher produce{2}'?",
+      "choices": [
+        "NO CHANGE: Local growing eliminates much of this waste, and this creates a path to fresher produce",
+        "Local growing eliminates much of this waste; in doing so, it creates a path to fresher produce",
+        "Local growing eliminates much of this waste, delivering fresher produce",
+        "Local growing eliminates much of this waste, while it creates a path to fresher produce"
+      ],
+      "answer_index": 2,
+      "explanation": "The original sentence contains a vague pronoun reference ('this' — referring to an unclear antecedent) and a wordy construction ('creates a path to'). Choice C replaces the second clause with a concise participial phrase ('delivering fresher produce'), eliminating the ambiguity and tightening the sentence. Choice B is acceptable grammatically but wordier than C. Choice D replaces one vague pronoun with another ('it') and adds the filler 'while.'",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): The pronoun 'this' lacks a clear noun antecedent (does it refer to 'eliminating waste' or 'local growing'?), and 'creates a path to' is wordy where a participial phrase suffices.",
+        "Choice B (semicolon + 'in doing so'): Grammatically correct but more verbose than Choice C; 'in doing so' adds no meaning that isn't already clear from context.",
+        "Choice D ('while it creates a path to'): Replaces the vague 'this' with an equally vague 'it,' and the phrase 'a path to fresher produce' remains unnecessarily indirect."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "MEDIUM item — the distinction between B and C is subtle. Human reviewer: confirm C is unambiguously better than B.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q03",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Clarity & Concision",
+      "difficulty": 2,
+      "passage_id": "eng-p01",
+      "stem": "Which of the following is the best version of the underlined portion '{3}are scarce or sometimes even completely nonexistent{3}'?",
+      "choices": [
+        "NO CHANGE: are scarce or sometimes even completely nonexistent",
+        "are completely absent or even nonexistent",
+        "are scarce or nonexistent",
+        "do not commonly exist in these neighborhoods"
+      ],
+      "answer_index": 2,
+      "explanation": "The original phrase stacks four redundant qualifiers: 'sometimes,' 'even,' 'completely,' and 'nonexistent' on top of 'scarce.' Since 'nonexistent' already represents the extreme end of the spectrum, 'sometimes even completely' adds no information. Choice C ('are scarce or nonexistent') concisely covers the full range from rare to absent. Choice B replaces one redundant pairing with another ('completely absent or even nonexistent'). Choice D restructures the clause awkwardly and loses precision.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): 'Sometimes even completely nonexistent' piles three modifiers onto 'nonexistent,' which is already an absolute — it cannot be 'complete' or 'more nonexistent.'",
+        "Choice B ('completely absent or even nonexistent'): Trades one redundancy for another; 'completely absent' and 'nonexistent' are synonyms in this context.",
+        "Choice D ('do not commonly exist in these neighborhoods'): Breaks the parallel structure of 'where supermarkets...' and introduces the vague 'commonly,' weakening the point."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q04",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Organization, Unity & Cohesion",
+      "difficulty": 4,
+      "passage_id": "eng-p01",
+      "stem": "The writer wants to add the following sentence to the paragraph that begins 'Skeptics of urban farming argue': 'One recent industry report estimated that the full return on a rooftop garden investment can take more than a decade to realize.' Where in that paragraph would this sentence most logically fit?",
+      "choices": [
+        "At the beginning of the paragraph, before 'Skeptics of urban farming argue'",
+        "After 'substantial upfront investment' (after the first sentence of the paragraph)",
+        "After 'before a single seed is planted' (after the second sentence of the paragraph)",
+        "After 'over several growing seasons' (after the third sentence of the paragraph)"
+      ],
+      "answer_index": 3,
+      "explanation": "The proposed sentence quantifies the time dimension of the economic problem. The third sentence of the paragraph ('In some cases, startup costs have exceeded the market value of food produced over several growing seasons') establishes that costs outpace food value. Placing the decade-timeline sentence immediately after reinforces and extends that claim with a specific timeframe. Placing it earlier (A, B, or C) introduces the time metric before the reader knows what the costs are being compared to.",
+      "distractor_rationales": [
+        "Choice A (before 'Skeptics'): Places specific evidence before the general claim is made, leaving the sentence without the context it needs to be understood.",
+        "Choice B (after sentence 1): The sentence about investment return is more relevant after the specific costs are listed than immediately after the general claim of 'substantial upfront investment.'",
+        "Choice C (after sentence 2): After listing what must be installed, the reader still hasn't seen the economic impact (costs exceeding food value); the decade-return sentence is more effective after that comparison is made."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — the distinction between C and D is subtle. Confirm with human reviewer.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q05",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Usage",
+      "difficulty": 2,
+      "passage_id": "eng-p01",
+      "stem": "In context, which of the following is the best version of the underlined word '{5}has exceeded{5}'?",
+      "choices": [
+        "NO CHANGE: has exceeded",
+        "exceeded",
+        "will have exceeded",
+        "have exceeded"
+      ],
+      "answer_index": 3,
+      "explanation": "The subject of the verb is 'startup costs,' which is plural. A plural subject requires a plural verb: 'have exceeded,' not 'has exceeded.' The present perfect tense ('have exceeded') is appropriate because the sentence describes a situation that has occurred up to the present time.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE — 'has exceeded'): Uses a singular verb ('has') with a plural subject ('startup costs') — subject-verb disagreement.",
+        "Choice B ('exceeded'): Shifts the sentence from present perfect to simple past, implying the situation is definitively over rather than an ongoing or recurring pattern.",
+        "Choice C ('will have exceeded'): Uses the future perfect tense, placing the event in the future — but the passage is describing what has already been observed, not a future prediction."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q06",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Organization, Unity & Cohesion",
+      "difficulty": 4,
+      "passage_id": "eng-p01",
+      "stem": "The writer is considering replacing '{6}Despite these challenges{6}' (at the start of the paragraph beginning 'Despite these challenges, many cities...') with 'Because of these challenges.' Should the writer make this change?",
+      "choices": [
+        "NO — 'Despite' correctly signals that cities found solutions in spite of the challenges; replacing it with 'Because of' would imply the challenges were the sole cause of the funding search, obscuring the contrastive relationship.",
+        "YES — 'Because of these challenges' shows that the challenges directly motivated cities to seek creative solutions, which is the more accurate causal account.",
+        "NO — both transitions are acceptable here; the writer could use either without meaningfully changing the paragraph's logic.",
+        "YES — 'Because of' is a stronger and more specific transition than 'Despite,' making the paragraph's argument clearer."
+      ],
+      "answer_index": 0,
+      "explanation": "'Despite' expresses adversarial contrast: the challenges existed, but cities succeeded anyway. This captures the paragraph's meaning (a positive outcome despite obstacles). 'Because of' expresses causation: the challenges caused cities to seek solutions. While there is a causal link, replacing 'despite' with 'because of' shifts the focus from overcoming obstacles to merely responding to them — a meaningful difference that weakens the contrastive structure.",
+      "distractor_rationales": [
+        "Choice B (YES, causal): The challenges did prompt a search for solutions, but 'despite' is more precise because it captures both the persistence of the challenges AND the positive outcome — 'because of' alone doesn't convey that the challenges were overcome.",
+        "Choice C (both work): The two transitions convey meaningfully different logical relationships — contrast vs. causation — making them not interchangeable in this context.",
+        "Choice D (YES, stronger): 'Because of' is not stronger; it simply substitutes causation for contrast, which alters the meaning rather than improving clarity."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item — Choice B is a strong distractor because the causal reading is not entirely wrong. Human reviewer: confirm the contrastive reading is clearly superior in context.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q07",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Effective Language Use",
+      "difficulty": 3,
+      "passage_id": "eng-p01",
+      "stem": "Which of the following is the best version of the underlined portion '{7}report increased social connection, stronger community ties, and a heightened sense of purpose{7}'?",
+      "choices": [
+        "NO CHANGE: report increased social connection, stronger community ties, and a heightened sense of purpose",
+        "report stronger community ties and a heightened sense of purpose",
+        "report that they feel more connected",
+        "report a heightened sense of purpose and togetherness"
+      ],
+      "answer_index": 1,
+      "explanation": "'Increased social connection' and 'stronger community ties' describe the same phenomenon, making the list redundant. Removing 'increased social connection' leaves two distinct, parallel items ('stronger community ties' and 'a heightened sense of purpose') that together convey the survey's key findings without repetition. Choices C and D are too vague and lose the precision of specific survey findings.",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): The first two items — 'increased social connection' and 'stronger community ties' — are near-synonyms in this context, creating unnecessary redundancy.",
+        "Choice C ('that they feel more connected'): Too vague and informal for the passage's analytical tone; loses both the 'purpose' finding and the precise language about community.",
+        "Choice D ('purpose and togetherness'): Merges two distinct findings into one vague phrase ('togetherness' is less precise than 'community ties') and drops 'heightened,' weakening the specificity."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q08",
+      "section": "english",
+      "reporting_category": "Knowledge of Language",
+      "subskill": "Word Choice",
+      "difficulty": 4,
+      "passage_id": "eng-p01",
+      "stem": "Which of the following is the best version of the underlined portion '{8}promises to multiply yields enormously{8}'?",
+      "choices": [
+        "NO CHANGE: promises to multiply yields enormously",
+        "promises to greatly increase yields",
+        "promises to make yields a lot bigger",
+        "promises to expand yields in a very significant way"
+      ],
+      "answer_index": 0,
+      "explanation": "'Multiply' is the most precise word choice here: it specifically implies scaling by a factor (not merely adding to), which aligns with the quantitative comparison that follows (one vertical acre equals ten to twenty conventional acres). 'Enormously' appropriately conveys the scale without informal register. Choices B, C, and D are progressively vaguer and, in the case of C, informal.",
+      "distractor_rationales": [
+        "Choice B ('greatly increase'): 'Increase' is less precise than 'multiply' — an increase could be small or large; 'multiply' signals a multiplicative scale consistent with the statistics that follow.",
+        "Choice C ('a lot bigger'): 'A lot bigger' is informal and imprecise, inconsistent with the analytical, informational tone of the passage.",
+        "Choice D ('in a very significant way'): Wordy and vague; 'in a very significant way' dilutes the impact that 'enormously' achieves in one word."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "HARD item testing NO CHANGE as correct — students often second-guess strong language. Human reviewer: confirm 'multiply yields enormously' is the clearest and most precise of the four options.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q09",
+      "section": "english",
+      "reporting_category": "Conventions of Standard English",
+      "subskill": "Punctuation",
+      "difficulty": 3,
+      "passage_id": "eng-p01",
+      "stem": "In context, which of the following is the best version of the underlined portion '{9}If these projections prove accurate urban agriculture{9}'?",
+      "choices": [
+        "NO CHANGE: If these projections prove accurate urban agriculture",
+        "If these projections prove accurate; urban agriculture",
+        "If these projections prove accurate, urban agriculture",
+        "If these, projections prove accurate, urban agriculture"
+      ],
+      "answer_index": 2,
+      "explanation": "An introductory adverbial clause ('If these projections prove accurate') must be followed by a comma before the main clause. Choice C correctly inserts this comma. Choice A omits the comma, running the subordinate clause into the main clause. Choice B uses a semicolon, which requires two independent clauses — 'If these projections prove accurate' is a dependent clause. Choice D inserts a comma inside the 'if' clause, which incorrectly splits the subject ('projections') from its verb ('prove').",
+      "distractor_rationales": [
+        "Choice A (NO CHANGE): Omits the comma that must follow an introductory subordinate clause, making the sentence harder to parse.",
+        "Choice B (semicolon): A semicolon must connect two independent clauses; 'If these projections prove accurate' is a dependent clause and cannot stand alone.",
+        "Choice D (comma after 'these'): Inserts punctuation inside the subordinate clause between a determiner ('these') and its noun ('projections'), incorrectly disrupting the clause's internal structure."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    },
+    {
+      "id": "eng-p01-q10",
+      "section": "english",
+      "reporting_category": "Production of Writing",
+      "subskill": "Topic Development",
+      "difficulty": 3,
+      "passage_id": "eng-p01",
+      "stem": "The writer is considering whether to keep or delete the final sentence of the essay: '{10}This coordinated approach will be essential if urban agriculture is to transition from a niche movement to a mainstream food source.{10}' Should this sentence be kept?",
+      "choices": [
+        "YES — it reinforces the essay's central argument by connecting sustained investment to the broader transformation of urban agriculture from niche to mainstream, providing effective closure.",
+        "YES — it introduces a compelling new counterargument that makes the essay more balanced.",
+        "NO — the previous sentence ('sustained investment from both governments and private organizations') already concludes the essay sufficiently, making this sentence redundant.",
+        "NO — essays about environmental topics should end with a specific statistic or data point rather than a general claim."
+      ],
+      "answer_index": 0,
+      "explanation": "The final sentence provides effective closure by linking 'sustained investment' (introduced in the prior sentence) to the larger vision of urban agriculture becoming a mainstream food source. This 'niche to mainstream' framing bookends the essay's optimistic tone and gives the reader a sense of completion. Choice B is wrong because the sentence introduces no counterargument. Choice C is wrong because the prior sentence states a condition without the forward-looking vision this sentence adds. Choice D applies an overly rigid rule that does not reflect effective writing practice.",
+      "distractor_rationales": [
+        "Choice B (new counterargument): The sentence restates and expands the investment theme; it does not introduce a counterargument or opposing view.",
+        "Choice C (redundant): The prior sentence names who must invest; this sentence adds WHY the investment matters (enabling the niche-to-mainstream transition), which is meaningfully different — not redundant.",
+        "Choice D (essays need statistics): This is a prescriptive rule without basis; concluding with a thematic statement is a valid and often superior rhetorical choice compared to ending on a data point."
+      ],
+      "calculator_allowed": null,
+      "modeling": false,
+      "source": "original",
+      "status": "needs_review",
+      "review_notes": "Medium item — Choice C is the most dangerous distractor. Human reviewer: confirm the final sentence meaningfully extends rather than repeats the prior sentence.",
+      "validator_flags": [],
+      "author_model": "claude-sonnet-4-6",
+      "created_at": "2026-07-11T01:00:00Z"
+    }
+  ]
+}

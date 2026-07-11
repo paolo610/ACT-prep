@@ -1,0 +1,150 @@
+{
+  "version": "1.0",
+  "source": "Enhanced ACT (act.org) proportions",
+  "sections": {
+    "english": {
+      "total_questions": 50,
+      "format": "passage-based",
+      "choices_per_question": 4,
+      "reporting_categories": {
+        "Production of Writing": {
+          "proportion": 0.40,
+          "target_count": 20,
+          "subskills": [
+            "Topic Development",
+            "Organization, Unity & Cohesion",
+            "Effective Language Use"
+          ]
+        },
+        "Conventions of Standard English": {
+          "proportion": 0.40,
+          "target_count": 20,
+          "subskills": [
+            "Sentence Structure",
+            "Usage",
+            "Punctuation"
+          ]
+        },
+        "Knowledge of Language": {
+          "proportion": 0.20,
+          "target_count": 10,
+          "subskills": [
+            "Style",
+            "Tone",
+            "Clarity & Concision",
+            "Word Choice"
+          ]
+        }
+      },
+      "difficulty_distribution": {
+        "easy": { "range": [1, 2], "proportion": 0.30, "target_count": 15 },
+        "medium": { "range": [3, 3], "proportion": 0.45, "target_count": 22 },
+        "hard": { "range": [4, 5], "proportion": 0.25, "target_count": 13 }
+      },
+      "passage_constraints": {
+        "passages_per_set": 5,
+        "questions_per_passage": 10,
+        "word_count_range": [300, 450],
+        "genres": ["informational", "narrative", "argumentative"]
+      }
+    },
+    "math": {
+      "total_questions": 45,
+      "format": "mostly standalone",
+      "choices_per_question": 4,
+      "modeling_proportion": 0.25,
+      "reporting_categories": {
+        "Preparing for Higher Math": {
+          "proportion": 0.80,
+          "target_count": 36,
+          "subskills": {
+            "Algebra": { "target_count": 8 },
+            "Functions": { "target_count": 7 },
+            "Geometry": { "target_count": 7 },
+            "Statistics & Probability": { "target_count": 7 },
+            "Number & Quantity": { "target_count": 7 }
+          }
+        },
+        "Integrating Essential Skills": {
+          "proportion": 0.20,
+          "target_count": 9,
+          "subskills": [
+            "Rates, Ratios & Proportions",
+            "Area & Volume",
+            "Average, Median & Proportional Relationships",
+            "Expression, Equation & Inequality Basics"
+          ]
+        }
+      },
+      "difficulty_distribution": {
+        "easy": { "range": [1, 2], "proportion": 0.30, "target_count": 14 },
+        "medium": { "range": [3, 3], "proportion": 0.45, "target_count": 20 },
+        "hard": { "range": [4, 5], "proportion": 0.25, "target_count": 11 }
+      },
+      "calculator_policy": {
+        "note": "ACT allows a calculator for all math questions; flag items where a calculator gives significant advantage"
+      }
+    },
+    "reading": {
+      "total_questions": 36,
+      "format": "passage-based",
+      "choices_per_question": 4,
+      "reporting_categories": {
+        "Key Ideas & Details": {
+          "proportion": 0.48,
+          "target_count": 17
+        },
+        "Craft & Structure": {
+          "proportion": 0.30,
+          "target_count": 11
+        },
+        "Integration of Knowledge & Ideas": {
+          "proportion": 0.22,
+          "target_count": 8
+        }
+      },
+      "difficulty_distribution": {
+        "easy": { "range": [1, 2], "proportion": 0.30, "target_count": 11 },
+        "medium": { "range": [3, 3], "proportion": 0.45, "target_count": 16 },
+        "hard": { "range": [4, 5], "proportion": 0.25, "target_count": 9 }
+      },
+      "passage_constraints": {
+        "passages_per_set": 4,
+        "one_paired_passage": true,
+        "questions_per_passage": 9,
+        "word_count_range": [700, 900],
+        "genres": ["literary_narrative", "social_science", "humanities", "natural_science"]
+      }
+    },
+    "science": {
+      "total_questions": 40,
+      "format": "data/experiment-based",
+      "choices_per_question": 4,
+      "reporting_categories": {
+        "Interpretation of Data": {
+          "proportion": 0.44,
+          "target_count": 18
+        },
+        "Scientific Investigation": {
+          "proportion": 0.25,
+          "target_count": 10
+        },
+        "Evaluating Models & Arguments": {
+          "proportion": 0.31,
+          "target_count": 12
+        }
+      },
+      "difficulty_distribution": {
+        "easy": { "range": [1, 2], "proportion": 0.30, "target_count": 12 },
+        "medium": { "range": [3, 3], "proportion": 0.45, "target_count": 18 },
+        "hard": { "range": [4, 5], "proportion": 0.25, "target_count": 10 }
+      },
+      "passage_constraints": {
+        "passages_per_set": 6,
+        "word_count_range": [200, 400],
+        "genres": ["data_representation", "research_summary", "conflicting_viewpoints"],
+        "requires_graphics_description": true
+      }
+    }
+  }
+}

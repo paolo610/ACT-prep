@@ -1,0 +1,15 @@
+{
+  "name": "aceproof-content",
+  "version": "1.0.0",
+  "description": "AceProof — content pipeline and question bank for ACT-style prep",
+  "scripts": {
+    "validate": "ts-node tools/validate.ts",
+    "validate:queue": "ts-node tools/validate.ts data/review-queue/*.json"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0",
+    "glob": "^10.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
